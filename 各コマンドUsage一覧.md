@@ -1,25 +1,25 @@
 # Usage
 
-[HOME](wiki/) > Usage
+[HOME](./) > Usage
 
 一部を除く全てのコマンドの usage を記載します。基本的に `narou <command>` でヘルプが表示されますが、
 一部引数を省略した場合の動作が定義されている場合がありますので、確実にヘルプを表示するには
  `narou <command> --help` もしくは `narou <command> -h` を使用して下さい。
 
 - [narou](#narou)
-- [narou download](#narou_download)
-- [narou update](#narou_update)
-- [narou list](#narou_list)
-- [narou convert](#narou_convert)
-- [narou diff](#narou_diff)
-- [narou setting](#narou_setting)
-- [narou alias](#narou_alias)
-- [narou inspect](#narou_inspect)
-- [narou send](#narou_send)
-- [narou folder](#narou_folder)
-- [narou browser](#narou_browser)
-- [narou remove](#narou_remove)
-- [narou freeze](#narou_freeze)
+- [narou download](#narou-download)
+- [narou update](#narou-update)
+- [narou list](#narou-list)
+- [narou convert](#narou-convert)
+- [narou diff](#narou-diff)
+- [narou setting](#narou-setting)
+- [narou alias](#narou-alias)
+- [narou inspect](#narou-inspect)
+- [narou send](#narou-send)
+- [narou folder](#narou-folder)
+- [narou browser](#narou-browser)
+- [narou remove](#narou-remove)
+- [narou freeze](#narou-freeze)
 
 ## <a name="narou"/>narou
 ```plain
@@ -50,7 +50,7 @@ Narou.rb ― 小説家になろうダウンローダ＆縦書用整形スクリ�
   (e.g. `narou d n4259s', `narou fr musyoku')
 ```
 
-## <a name="narou_download"/>narou download
+## <a name="narou-download"/>narou download
 ```plain
 Usage: narou download <target> [<target2> ...] [options]
 
@@ -72,7 +72,7 @@ Usage: narou download <target> [<target2> ...] [options]
     -n, --no-convert     変換をせずダウンロードのみ実行する
 ```
 
-## <a name="narou_update"/>narou update
+## <a name="narou-update"/>narou update
 ```plain
 Usage: narou update [<target> <target2> ...] [option]
 
@@ -92,7 +92,7 @@ Usage: narou update [<target> <target2> ...] [option]
     -n, --no-convert     変換をせずアップデートのみ実行する
 ```
 
-## <a name="narou_list"/>narou list
+## <a name="narou-list"/>narou list
 ```plain
 Usage: narou list [<number>] [options]
 
@@ -112,7 +112,7 @@ Usage: narou list [<number>] [options]
     -u, --url            小説の掲載ページも表示する
 ```
 
-## <a name="narou_convert"/>narou convert
+## <a name="narou-convert"/>narou convert
 ```plain
 Usage: narou convert <target> [<target2> ...] [option]
 
@@ -152,7 +152,7 @@ Usage: narou convert <target> [<target2> ...] [option]
     詳しくは narou setting --help を参照して下さい。
 ```
 
-## <a name="narou_diff"/>narou diff
+## <a name="narou-diff"/>narou diff
 ```plain
 Usage: narou diff [<target>] [options ...]
 
@@ -180,7 +180,7 @@ Usage: narou diff [<target>] [options ...]
     -c, --clean          指定した小説の差分データを全て削除する
 ```
 
-## <a name="narou_setting"/>narou setting
+## <a name="narou-setting"/>narou setting
 ```plain
 Usage: narou setting [<name>=<value> ...] [options]
 
@@ -216,7 +216,7 @@ Usage: narou setting [<name>=<value> ...] [options]
     -a, --all            設定できる全ての変数名を表示する
 ```
 
-## <a name="narou_alias"/>narou alias
+## <a name="narou-alias"/>narou alias
 ```plain
 Usage: narou alias [<alias_name>=<target> ...] [options]
 
@@ -235,7 +235,7 @@ Usage: narou alias [<alias_name>=<target> ...] [options]
     -l, --list           現在の割り当て一覧を表示する
 ```
 
-## <a name="narou_inspect"/>narou inspect
+## <a name="narou-inspect"/>narou inspect
 ```plain
 Usage: narou inspect [<target> ...]
 
@@ -249,7 +249,7 @@ Usage: narou inspect [<target> ...]
     narou inspect 6   # ログを表示したい小説を指定する
 ```
 
-## <a name="narou_send"/>narou send
+## <a name="narou-send"/>narou send
 ```plain
 Usage: narou send <device> <target1> [<target2> ...]
 
@@ -266,7 +266,7 @@ Usage: narou send <device> <target1> [<target2> ...]
     narou send 6        # <device>の省略
 ```
 
-## <a name="narou_folder"/>narou folder
+## <a name="narou-folder"/>narou folder
 ```plain
 Usage: narou folder <target> [<target2> ...]
 
@@ -277,7 +277,7 @@ Usage: narou folder <target> [<target2> ...]
     narou folder musyoku
 ```
 
-## <a name="narou_browser"/>narou browser
+## <a name="narou-browser"/>narou browser
 ```plain
 Usage: narou browser <target> [<target2> ...]
 
@@ -289,7 +289,7 @@ Usage: narou browser <target> [<target2> ...]
     -v, --vote           指定した小説の投票・感想を投稿するページを表示する
 ```
 
-## <a name="narou_remove"/>narou remove
+## <a name="narou-remove"/>narou remove
 ```plain
 Usage: narou remove <target> [<target2> ...] [options]
 
@@ -311,7 +311,7 @@ Usage: narou remove <target> [<target2> ...] [options]
         --with-file      小説の保存フォルダ・ファイルも全て削除する
 ```
 
-## <a name="narou_freeze"/>narou freeze
+## <a name="narou-freeze"/>narou freeze
 ```plain
 Usage: narou freeze <target> [<target2> ...]
 

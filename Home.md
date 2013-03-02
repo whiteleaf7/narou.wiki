@@ -58,6 +58,7 @@ gem install narou
 
 ### 初心者向け：
 必須ツールのインストールを含めて説明します。すでに導入済みの場合は読み飛ばして下さい。
+
 ただし、AozoraEpub3 に関してだけは Narou.rb 用に別途新規インストールすることをオススメします。
 それはこのアプリケーションが AozoraEpub3 用の構成ファイルを書き換えるからです。
 
@@ -71,7 +72,7 @@ gem install narou
 2. [AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html) をインストールします。
 	- インストールしたフォルダを覚えておきましょう。3.で必要になります。
 3. [kindlegen](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) をインストールします。
-	- *I agree to terms of use* にチェックを入れ、*KindleGen v2.8 for Windows (XP, Vista, 7)* をダウンロードし、解凍します。
+	- *I agree to terms of use* にチェックを入れ、 *KindleGen v2.8 for Windows (XP, Vista, 7)* をダウンロードし、解凍します。
 	- kindlegen.exe を **AozoraEpub3 をインストールしたフォルダにコピー** します。
 4. Narou.rb をインストールします。コンソールを立ち上げ（Winキー+R→cmd と入力すれば立ち上がります）、
 	```
@@ -90,6 +91,7 @@ gem install narou
 	
 	と順番に入力します(> は入力する必要はありません)。`narou init`を入力したら、AozoraEpub3 のフォルダの入力を求められますので、
 2.でインストールしたフォルダを入力して下さい(コンソールにエクスプローラからフォルダをドラッグで入力出来ます）。
+	
 	以下に narou init からのコンソールの表示例を記述します。
 	```
 	c:\MyNovel>narou init
@@ -103,7 +105,7 @@ gem install narou
 	
 	AozoraEpub3のあるフォルダを入力して下さい
 	(未入力でスキップ):
-	>C:\Users\whiteleaf\Documents\GitHub\narou\AozoraEpub3
+	>C:\Application\AozoraEpub3
 	
 	(次のファイルを書き換えました)
 	～～ 以下略 ～～
