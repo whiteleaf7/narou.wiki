@@ -4,7 +4,9 @@
 一部引数を省略した場合の動作が定義されている場合がありますので、確実にヘルプを表示するには
  `narou <command> --help` もしくは `narou <command> -h` を使用して下さい。
 
-## narou
+- [narou](#narou)
+
+## <a name="#narou"/>narou
 ```plain
 Narou.rb ― 小説家になろうダウンローダ＆縦書用整形スクリプト
 
