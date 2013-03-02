@@ -1,5 +1,7 @@
 # Usage
 
+[HOME](wiki/) > Usage
+
 一部を除く全てのコマンドの usage を記載します。基本的に `narou <command>` でヘルプが表示されますが、
 一部引数を省略した場合の動作が定義されている場合がありますので、確実にヘルプを表示するには
  `narou <command> --help` もしくは `narou <command> -h` を使用して下さい。
