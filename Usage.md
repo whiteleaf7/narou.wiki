@@ -128,7 +128,8 @@ Usage: narou convert <target> [<target2> ...] [option]
     -v, --verbose        AozoraEpub3, kindlegen の標準出力を全て表示します
 
   Configuration:
-    --no-epub, --no-mobi, --no-strip, --no-open , --inspect は narou setting コマンドで恒常的な設定にすることが可能です。
+    --no-epub, --no-mobi, --no-strip, --no-open , --inspect は narou setting コマンドで
+恒常的な設定にすることが可能です。
     convert.copy_to を設定すれば変換したEPUB/MOBIを指定のフォルダに自動でコピー出来ます。
     device で設定した端末が接続されていた場合、対応するデータを自動送信します。
     詳しくは narou setting --help を参照して下さい。
@@ -156,7 +157,8 @@ Usage: narou diff [<target>] [options ...]
     #            %OLD : 古い方の差分用ファイルパス
     narou setting difftool.arg='-e -x -ub -dl "NEW" -dr "OLD" %NEW %OLD'
 
-    -n, --number NUM     比較する差分を遡って指定する。最新のアップデートと直前のデータを比較するなら-n 1、2個前のアップデートなら-n 2。(デフォルトは-n 1)
+    -n, --number NUM     比較する差分を遡って指定する。最新のアップデートと直前の
+データを比較するなら-n 1、2個前のアップデートなら-n 2。(デフォルトは-n 1)
     -l, --list           指定した小説の差分一覧を表示する
     -c, --clean          指定した小説の差分データを全て削除する
 ```
