@@ -1,6 +1,6 @@
 Narou.rb 説明書
 --------------
-- [説明](#description)
+- [概要](#summary)
 - [作った人](#author)
 - [必須ツール](#require_tools)
 - [インストール](#how_to_install)
@@ -10,8 +10,8 @@ Narou.rb 説明書
 - [添付のDMincho.ttfについて](#about_dmincho_font)
 - [更新履歴](#changelog)
 
-<a name="description"/>説明 - Description
------------------------------------------
+<a name="summary"/>概要 - Summary
+---------------------------------
 このアプリケーションは[小説家になろう](http://syosetu.com/)にある小説を電子書籍端末で快適に読むための支援ツールです。
 
 全てコンソールで操作するCUIアプリケーションです。
@@ -67,11 +67,12 @@ gem install narou
 
 1. Ruby をインストールします。
 	- [RubyInstaller](http://rubyinstaller.org/)からインストールするのが簡単です。
-	- Download → RubyInstallers の欄にある *Ruby 1.9.3-pXXX* をダウンロードし、インストールします。
+	- Download → RubyInstallers の欄にある **Ruby 1.9.3-pXXX** をダウンロードし、インストールします。
 2. [AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html) をインストールします。
 	- インストールしたフォルダを覚えておきましょう。3.で必要になります。
-3. [kindlegen](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) を
-	*AozoraEpub3 をインストールしたフォルダにコピー* します。
+3. [kindlegen](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) をインストールします。
+	- *I agree to terms of use* にチェックを入れ、*KindleGen v2.8 for Windows (XP, Vista, 7)* をダウンロードし、解凍します。
+	- kindlegen.exe を **AozoraEpub3 をインストールしたフォルダにコピー** します。
 4. Narou.rb をインストールします。コンソールを立ち上げ（Winキー+R→cmd と入力すれば立ち上がります）、
 	```
 	gem install narou
@@ -79,7 +80,7 @@ gem install narou
 	
 	と入力します。
 5. 小説を管理するために好きな場所にフォルダを作成し、そのフォルダを初期化します。
-ここでは **C:\MyNovel** を管理用フォルダとして話を進めます。4.で立ち上げたコンソールで、
+	ここでは **C:\MyNovel** を管理用フォルダとして作成することで話を進めます。4.で立ち上げたコンソールで、
 	```
 	> cd c:/
 	> mkdir MyNovel
@@ -88,7 +89,8 @@ gem install narou
 	```
 	
 	と順番に入力します(> は入力する必要はありません)。`narou init`を入力したら、AozoraEpub3 のフォルダの入力を求められますので、
-2.でインストールしたフォルダを入力して下さい(コンソールにエクスプローラからフォルダをドラッグで入力出来ます）。以下に narou init からのコンソールの表示例を記述します。
+2.でインストールしたフォルダを入力して下さい(コンソールにエクスプローラからフォルダをドラッグで入力出来ます）。
+	以下に narou init からのコンソールの表示例を記述します。
 	```
 	c:\MyNovel>narou init
 	.narou/ を作成しました
@@ -109,10 +111,10 @@ gem install narou
 
 これで **C:\MyNovel** 以下のフォルダでNarou.rbの各種コマンドが使用できるようになります。
 
-<a name="how_to_use"使い方 - How to use
+<a name="how_to_use"/>使い方 - How to use
 ---------------------------------------
 
-### [基本的な使い方](wiki/使い方)
+### [基本的な使い方](wiki/基本的な使い方)
 
 ### [各コマンドUsage一覧](wiki/Usage)
 
@@ -127,14 +129,14 @@ https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
 
 ### OS別動作状況
 
-|OS名           |Rubyバージョン|動作|備考                                    |
-|---------------|--------------|:--:|----------------------------------------|
-|Windows7 64 bit|Ruby 1.9.3    | ◎ |製作者と同じ環境                        |
-|Windows7 64 bit|Ruby 1.9.2    | × |1.9.2から前は対応していません           |
-|WindowsXP      |Ruby 1.9.3    | ◎ |                                        |
-|Windows7 64 bit|Ruby 2.0.0    | ○ |動くが一部ライブラリで警告が出る        |
-|Mac OS X       |Ruby x.x.x    | △ |動作未確認                              |
-|Linux          |Ruby 1.9.3    | ○ |SL6で軽く確認。folderとbrowserは動かない|
+|OS名           |Rubyバージョン|動作|備考                                            |
+|---------------|--------------|:--:|------------------------------------------------|
+|Windows7 64 bit|Ruby 1.9.3    | ◎ |製作者と同じ環境                                |
+|Windows7 64 bit|Ruby 1.9.2    | × |1.9.2から前は対応していません                   |
+|WindowsXP      |Ruby 1.9.3    | ◎ |                                                |
+|Windows7 64 bit|Ruby 2.0.0    | ○ |動くが一部ライブラリで警告が出る                |
+|Mac OS X       |Ruby x.x.x    | △ |動作未確認                                      |
+|Linux          |Ruby 1.9.3    | ○ |SL6で軽く確認。folder, browser は動かない       |
 
 > ◎：動作確認済み、○：動くが一部に何か問題がありそう、△：多分動くかも、×：動きません
 
