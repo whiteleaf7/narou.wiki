@@ -123,6 +123,8 @@ gem install narou
 
 ### [[応用的な使い方]]
 
+### [[小説をカスタマイズする]]
+
 ### [[各コマンドUsage一覧]]
 
 <a name="support"/>サポート - Support
