@@ -1,8 +1,5 @@
 Narou.rb 説明書
-===============
-
-メニュー
---------
+--------------
 - [説明](#description)
 - [作った人](#author)
 - [必須ツール](#require_tools)
@@ -19,7 +16,7 @@ Narou.rb 説明書
 
 全てコンソールで操作するCUIアプリケーションです。
 
-縦書に特化しており、どんな文章だろうとほぼ違和感なく縦書で読むことが出来るでしょう。また、若干の校正機能もありますので、
+縦書に特化しており、どんな文章だろうとほぼ違和感なく縦書で読むことができるように変換します。また、若干の校正機能もありますので、
 小説としては許されない記述法などは矯正します。（例：感嘆符のあとにはスペースが必ずくる）
 
 簡単にまとめると以下の様なことが出来ます。
@@ -27,13 +24,12 @@ Narou.rb 説明書
 1. 小説家になろうから小説をダウンロード
 2. ダウンロードした小説の更新管理(新規投稿、改稿された既存話をダウンロード)
 3. 縦書で読みやすい様にがっつり変換（校正、整形）
-4. AozoraEpub3でEPUB化
-5. KindlegenによるMOBI化
-6. 接続されている端末に送信
+4. AozoraEpub3、kindlegenによるでEPUB/MOBI出力
+5. 接続されている端末に送信
 
-１～６はすべて自動化されていて、利用者がほとんど操作をしなくても良いように設計されています。（各コマンドを使うことにより、ダウンロードのみ、変換のみ、送信のみ、なども可能です）
+１～５はすべて自動化されていて、利用者がほとんど操作をしなくても良いように設計されています。（各コマンドを使うことにより、ダウンロードのみ、変換のみ、送信のみ、なども可能です）
 
-上で説明していない機能もまだまだあります。（更新された小説のどこが変更されたかを目視するdiffなど）
+上で説明していない機能もまだあります。（更新された小説のどこが変更されたかを目視するdiffなど）
 
 <a name="author"/>作った人 - Author
 ----------------------------------
@@ -45,7 +41,7 @@ Narou.rb 説明書
 <a name="require_tools"/>必須ツール - Require tools
 ---------------------------------------------------
 * Ruby 1.9.3 (2.0.0は動きますがまだ動作保証外です)
-	* Windows: [Ruby MSI Packages](http://www.artonx.org/data/asr/), その他OS: 適当に
+	* Windows: [RubyInstaller](http://rubyinstaller.org/), その他OS: 適当に
 * [AozoraEpub3 1.1.0系](http://www18.atwiki.jp/hmdev/pages/21.html)
 * Java 6以降（AozoraEpub3で必須）
 * [kindlegen](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211)
@@ -56,7 +52,7 @@ Narou.rb 説明書
 ```
 gem install narou
 ```
-でインストール出来ます。
+でインストール出来ます。`narou` とタイプしてヘルプを参照して下さい。
 
 *****
 
@@ -65,18 +61,17 @@ gem install narou
 ただし、AozoraEpub3 に関してだけは Narou.rb 用に別途新規インストールすることをオススメします。
 それはこのアプリケーションが AozoraEpub3 用の構成ファイルを書き換えるからです。
 
-> * Windows7ユーザを対象に説明します。他のOSの場合は適宜読み替えて下さい。
+> * Windowsユーザを対象に説明します。他のOSの場合は適宜読み替えて下さい。
 > 	* Windows以外の動作は確認していません。動作報告は歓迎いたします。
 > * 3番のkindlegenのインストールはKindleを使わない方は必要ありません。
 
 1. Ruby をインストールします。
-	- [Windows用パッケージ](http://www.artonx.org/data/asr/)からインストールするのが簡単です。
-	- Ruby-1.9.3-p*** Microsoft Installer Package を選びましょう。
-	- インストールしたRubyにパスを通します → [参考ページ](http://www.rubylife.jp/install/install/index3.html)
+	- [RubyInstaller](http://rubyinstaller.org/)からインストールするのが簡単です。
+	- Download → RubyInstallers の欄にある *Ruby 1.9.3-pXXX* をダウンロードし、インストールします。
 2. [AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html) をインストールします。
 	- インストールしたフォルダを覚えておきましょう。3.で必要になります。
 3. [kindlegen](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) を
-	AozoraEpub3 をインストールしたフォルダにコピーします。
+	*AozoraEpub3 をインストールしたフォルダにコピー* します。
 4. Narou.rb をインストールします。コンソールを立ち上げ（Winキー+R→cmd と入力すれば立ち上がります）、
 	```
 	gem install narou
@@ -86,14 +81,14 @@ gem install narou
 5. 小説を管理するために好きな場所にフォルダを作成し、そのフォルダを初期化します。
 ここでは **C:\MyNovel** を管理用フォルダとして話を進めます。4.で立ち上げたコンソールで、
 	```
-	cd c:/
-	mkdir MyNovel
-	cd MyNovel
-	narou init
+	> cd c:/
+	> mkdir MyNovel
+	> cd MyNovel
+	> narou init
 	```
 	
-	と順番に入力します。`narou init`を入力したら、AozoraEpub3 のフォルダの入力を求められますので、
-2.でインストールしたフォルダを入力して下さい(コンソールにエクスプローラからフォルダをドラッグで入力出来ます）。
+	と順番に入力します(> は入力する必要はありません)。`narou init`を入力したら、AozoraEpub3 のフォルダの入力を求められますので、
+2.でインストールしたフォルダを入力して下さい(コンソールにエクスプローラからフォルダをドラッグで入力出来ます）。以下に narou init からのコンソールの表示例を記述します。
 	```
 	c:\MyNovel>narou init
 	.narou/ を作成しました
