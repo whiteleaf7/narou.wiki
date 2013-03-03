@@ -72,6 +72,7 @@ gem install narou
 1. Ruby をインストールします。
 	- [RubyInstaller](http://rubyinstaller.org/)からインストールするのが簡単です。
 	- Download → RubyInstallers の欄にある **Ruby 1.9.3-pXXX** をダウンロードし、インストールします。
+		- 環境変数PATHにパスを通すように設定して下さい。
 2. [AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html) をインストールします。
 	- インストールしたフォルダを覚えておきましょう。3.で必要になります。
 3. [kindlegen](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) をインストールします。
