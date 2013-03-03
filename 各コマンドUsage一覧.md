@@ -1,7 +1,7 @@
 各コマンドUsage一覧
 ===================
 
-[[HOME]] > 各コマンドUsage一覧
+[[HOME]] > [[使い方]] > 各コマンドUsage一覧
 
 一部を除く全てのコマンドの usage を記載します。基本的に `narou <command>` でヘルプが表示されますが、
 一部引数を省略した場合の動作が定義されている場合がありますので、確実にヘルプを表示するには
@@ -127,6 +127,7 @@ Usage: narou convert <target> [<target2> ...] [option]
   ※複数指定した場合に-oオプションがあった場合、ファイル名に連番がつきます。
   ・MOBI化する場合は narou setting device=kindle をして下さい。
   ・device=kobo の場合、.kepub.epub を出力します。
+  ・全て更新する場合、convert.no-openが設定されていなくても保存フォルダは開きません。
 
   Example:
     narou convert n9669bk
