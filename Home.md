@@ -117,7 +117,7 @@ gem install narou
 
 これで **C:\MyNovel** 以下のフォルダでNarou.rbの各種コマンドが使用できるようになります。
 
-<a name="how_to_use"/>使い方 - How to use
+<a name="how_to_use"/>[[使い方]] - How to use
 ---------------------------------------
 
 ### [[基本的な使い方]]
