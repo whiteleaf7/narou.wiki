@@ -128,6 +128,23 @@ gem install narou
 
 ### [[各コマンドUsage一覧]]
 
+<a name="how_to_update"/>アップデート - How to update
+-----------------------------------------------------
+
+Narou.rb 本体をアップデートするには、
+
+```
+gem update narou
+```
+
+とコンソールで実行して下さい。Narou.rb のバージョンは
+
+```
+narou version
+```
+
+で表示出来ます。
+
 <a name="support"/>サポート - Support
 -------------------------------------
 https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
@@ -142,7 +159,7 @@ https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
 |OS名           |Rubyバージョン|動作|備考                                            |
 |---------------|--------------|:--:|------------------------------------------------|
 |Windows7 64 bit|Ruby 1.9.3    | ◎ |製作者と同じ環境                                |
-|Windows7 64 bit|Ruby 1.9.2    | × |1.9.2から前は対応していません                   |
+|Windows7 64 bit|Ruby 1.9.2    | × |1.9.2から前は対応していません                    |
 |WindowsXP      |Ruby 1.9.3    | ◎ |                                                |
 |Windows7 64 bit|Ruby 2.0.0    | ○ |動くが一部ライブラリで警告が出る                |
 |Mac OS X       |Ruby x.x.x    | △ |動作未確認                                      |
@@ -187,4 +204,4 @@ http://ux.getuploader.com/whiteleaf/download/23/ipam.rar
 <a name="changelog"/>更新履歴 - ChangeLog
 -----------------------------------------
 
-[ChangeLog](https://github.com/whiteleaf7/narou/blob/master/ChangeLog.txt) 参照
+[ChangeLog](https://github.com/whiteleaf7/narou/blob/master/ChangeLog.md) 参照
