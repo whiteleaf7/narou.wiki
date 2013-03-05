@@ -7,6 +7,8 @@
 一部引数を省略した場合の動作が定義されている場合がありますので、確実にヘルプを表示するには
  `narou <command> --help` もしくは `narou <command> -h` を使用して下さい。
 
+> version 1.1.0 時点のデータです。
+
 - [narou](#narou)
 - [narou download](#narou-download)
 - [narou update](#narou-update)
@@ -333,5 +335,6 @@ Usage: narou freeze <target> [<target2> ...]
 ****
 
 * [[基本的な使い方]]
+* [[応用的な使い方]]
 * [[小説をカスタマイズする]]
-* [[各コマンドUsage一覧]]
+* [[テキストデータを変換する]]

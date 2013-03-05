@@ -126,6 +126,8 @@ gem install narou
 
 ### [[小説をカスタマイズする]]
 
+### [[テキストファイルを変換する]]
+
 ### [[各コマンドUsage一覧]]
 
 <a name="how_to_update"/>アップデート - How to update
