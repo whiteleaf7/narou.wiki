@@ -244,7 +244,6 @@ Usage: narou alias [<alias_name>=<target> ...] [options]
 Usage: narou inspect [<target> ...]
 
   ・引数を指定しなかった場合は直前に変換した小説の状態調査状況ログを表示します。
-
   ・小説を指定した場合はその小説のログを表示します。
   ・narou setting convert.inspect=true とすれば変換時に常に表示されるようになります。
 
@@ -337,4 +336,4 @@ Usage: narou freeze <target> [<target2> ...]
 * [[基本的な使い方]]
 * [[応用的な使い方]]
 * [[小説をカスタマイズする]]
-* [[テキストデータを変換する]]
+* [[テキストファイルを変換する]]
