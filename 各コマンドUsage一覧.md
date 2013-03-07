@@ -61,7 +61,6 @@ Usage: narou download <target> [<target2> ...] [options]
   ・一度に複数の小説を指定する場合は空白で区切って下さい。
   ・ダウンロード終了後に変換処理を行います。ダウンロードのみする場合は-nオプションを指定して下さい。
   ・すでにダウンロード済みの小説の場合は何もしません。
-  ・ダウンロード済みの小説を再度ダウンロードする場合、IDや小説名を指定出来ますが、-fオプションを付けて下さい。
 
   Example:
     narou download n9669bk
@@ -71,7 +70,7 @@ Usage: narou download <target> [<target2> ...] [options]
     narou download n9669bk -n
 
   Options:
-    -f, --force          ダウンロード済みでも強制ダウンロードして上書きする
+    -f, --force          全話を再ダウンロードする。中身が同じなら上書きはしない
     -n, --no-convert     変換をせずダウンロードのみ実行する
 ```
 

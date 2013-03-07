@@ -43,11 +43,11 @@ Narou.rb 説明書
 
 <a name="require_tools"/>必須ツール - Require tools
 ---------------------------------------------------
-* Ruby 1.9.3 (2.0.0は動きますがまだ動作保証外です)
+* Ruby 1.9.3以上
 	* Windows: [RubyInstaller](http://rubyinstaller.org/), その他OS: 適当に
-* [AozoraEpub3 1.1.0系](http://www18.atwiki.jp/hmdev/pages/21.html)
+* [AozoraEpub3 1.1.0系(b29以上)](http://www18.atwiki.jp/hmdev/pages/21.html)
 * Java 6以降（AozoraEpub3で必須）
-* [kindlegen](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211)
+* [kindlegen 2.8以降](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211)
 
 <a name="how_to_install"/>インストール - How to install
 -------------------------------------------------------
@@ -71,7 +71,7 @@ gem install narou
 
 1. Ruby をインストールします。
 	- [RubyInstaller](http://rubyinstaller.org/)からインストールするのが簡単です。
-	- Download → RubyInstallers の欄にある **Ruby 1.9.3-pXXX** をダウンロードし、インストールします。
+	- Download → RubyInstallers の欄にある **Ruby 2.0.0-pX** をダウンロードし、インストールします。
 		- 環境変数PATHにパスを通すように設定して下さい。
 2. [AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html) をインストールします。
 	- インストールしたフォルダを覚えておきましょう。3.で必要になります。
@@ -160,12 +160,13 @@ https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
 
 |OS名           |Rubyバージョン|動作|備考                                            |
 |---------------|--------------|:--:|------------------------------------------------|
-|Windows7 64 bit|Ruby 1.9.3    | ◎ |製作者と同じ環境                                |
-|Windows7 64 bit|Ruby 1.9.2    | × |1.9.2から前は対応していません                    |
+|Windows7 64 bit|Ruby 2.0.0    | ◎ |速いので推奨                                    |
+|Windows7 64 bit|Ruby 1.9.3    | ◎ |                                                |
+|Windows7 64 bit|Ruby 1.9.2    | × |1.9.2より前は対応していません                   |
 |WindowsXP      |Ruby 1.9.3    | ◎ |                                                |
-|Windows7 64 bit|Ruby 2.0.0    | ○ |動くが一部ライブラリで警告が出る                |
 |Mac OS X       |Ruby x.x.x    | △ |動作未確認                                      |
 |Linux          |Ruby 1.9.3    | ○ |SL6で軽く確認。folder, browser は動かない       |
+|Cygwin         |Ruby 1.9.3    | × |libyaml入れれば動くかもしれません               |
 
 > ◎：動作確認済み、○：動くが一部に何か問題がありそう、△：多分動くかも、×：動きません
 
