@@ -8,6 +8,7 @@ Narou.rb 説明書
 - [必須ツール](#require_tools)
 - [インストール](#how_to_install)
 - [使い方](#how_to_use)
+- [アップデート](#how_to_update)
 - [サポート](#support)
 - [動作環境](#platform)
 - [添付のDMincho.ttfについて](#about_dmincho_font)
@@ -147,6 +148,8 @@ narou version
 ```
 
 で表示出来ます。
+
+**アップデートをしたときは、 `narou init` コマンドを再度使用し、AozoraEpub3の設定を再設定して下さい。**
 
 <a name="support"/>サポート - Support
 -------------------------------------
