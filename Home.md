@@ -76,9 +76,10 @@ gem install narou
 	- Download → RubyInstallers の欄にある **Ruby 2.0.0-pX** をダウンロードし、インストールします。
 		- 環境変数PATHにパスを通すように設定して下さい。
 2. [AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html) をインストールします。
+	- **AozoraEpub3-1.1.0bXX** をインストールします。
 	- インストールしたフォルダを覚えておきましょう。3.で必要になります。
 3. [kindlegen](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) をインストールします。
-	- *I agree to terms of use* にチェックを入れ、 *KindleGen v2.8 for Windows (XP, Vista, 7)* をダウンロードし、解凍します。
+	- *I agree to terms of use* にチェックを入れ、 **KindleGen v2.8 for Windows (XP, Vista, 7)** をダウンロードし、解凍します。
 	- kindlegen.exe を **AozoraEpub3 をインストールしたフォルダにコピー** します。
 4. Narou.rb をインストールします。コンソールを立ち上げ（Winキー+R→cmd と入力すれば立ち上がります）、
 	```
