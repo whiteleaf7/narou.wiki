@@ -7,6 +7,7 @@ Narou.rb 説明書
 - [作った人](#author)
 - [必須ツール](#require_tools)
 - [インストール](#how_to_install)
+- [注意](#attention)
 - [使い方](#how_to_use)
 - [アップデート](#how_to_update)
 - [サポート](#support)
@@ -119,6 +120,15 @@ gem install narou
 	```
 
 これで **C:\MyNovel** 以下のフォルダでNarou.rbの各種コマンドが使用できるようになります。
+
+<a name="attention"/>注意 - Attention
+-----------------------------------
+**Narou.rb、AozoraEpub3をアップデートした時の注意**
+
+`narou init` をしたフォルダで、再度 `narou init` コマンドを実行し、AozoraEpub3 の設定を反映させて下さい。
+特に AozoraEpub3 をアップデートした時は、設定ファイル等が初期化されてしまいますので、Narou.rbの設定を反映させるためにもこの作業が必要です。
+
+（narou init コマンドでデータが初期化されるということはありません）
 
 <a name="how_to_use"/>[[使い方]] - How to use
 ---------------------------------------
