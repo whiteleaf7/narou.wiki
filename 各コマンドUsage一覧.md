@@ -28,7 +28,7 @@
 ```plain
 Narou.rb ― 小説家になろうダウンローダ＆縦書用整形スクリプト
 
- Usage: narou <command> [arguments...] [options...]
+ Usage: narou <command> [arguments...] [options...] [--no-color]
 
  コマンドの簡単な説明:
    download     指定した小説をダウンロードします
@@ -51,6 +51,7 @@ Narou.rb ― 小説家になろうダウンローダ＆縦書用整形スクリ�
   各コマンドの詳細は narou <command> -h/--help を参照してください。
   各コマンドは先頭の一文字か二文字でも指定できます。
   (e.g. `narou d n4259s', `narou fr musyoku')
+  表示の色は--no-colorとオプションを付けるか`narou s no-color=true'で消せます。
 ```
 
 ## <a name="narou-download"/>narou download
