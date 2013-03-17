@@ -7,7 +7,7 @@
 一部引数を省略した場合の動作が定義されている場合がありますので、確実にヘルプを表示するには
  `narou <command> --help` もしくは `narou <command> -h` を使用して下さい。
 
-> version 1.1.0 時点のデータです。
+> version 1.1.2 時点のデータです。
 
 - [narou](#narou)
 - [narou download](#narou-download)
@@ -288,6 +288,8 @@ Usage: narou browser <target> [<target2> ...]
   Example:
     narou browser n9669bk
     narou browser musyoku
+
+  Options:
     -v, --vote           指定した小説の投票・感想を投稿するページを表示する
 ```
 
