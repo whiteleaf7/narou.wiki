@@ -62,6 +62,8 @@ gem install narou
 ```
 でインストール出来ます。`narou` とタイプしてヘルプを参照して下さい。
 
+> Linux等のOSでは `sudo gem install narou` とする必要があるかもしれません。
+
 *****
 
 ### 初心者向け：
@@ -71,7 +73,6 @@ gem install narou
 それはこのアプリケーションが AozoraEpub3 用の構成ファイルを書き換えるからです。
 
 > * Windowsユーザを対象に説明します。他のOSの場合は適宜読み替えて下さい。
-> 	* Windows以外の動作は確認していません。動作報告は歓迎いたします。
 > * 3番のkindlegenのインストールはKindleを使わない方は必要ありません。
 
 1. Ruby をインストールします。
@@ -79,8 +80,8 @@ gem install narou
 	- Download → RubyInstallers の欄にある **Ruby 2.0.0-pX** をダウンロードし、インストールします。
 		- 環境変数PATHにパスを通すように設定して下さい。
 2. [AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html) をインストールします。
-	- **AozoraEpub3-1.1.0bXX** をインストールします。
-	- インストールしたフォルダを覚えておきましょう。3.で必要になります。
+	- **AozoraEpub3-1.1.0bXX** をダウロード・解凍し、任意のフォルダにコピーします。
+	- インストールしたフォルダを覚えておきましょう。3.及び5.で必要になります。
 3. [kindlegen](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) をインストールします。
 	- *I agree to terms of use* にチェックを入れ、 **KindleGen v2.8 for Windows (XP, Vista, 7)** をダウンロードし、解凍します。
 	- kindlegen.exe を **AozoraEpub3 をインストールしたフォルダにコピー** します。
@@ -130,7 +131,7 @@ gem install narou
 `narou init` をしたフォルダで、再度 `narou init` コマンドを実行し、AozoraEpub3 の設定を反映させて下さい。
 特に AozoraEpub3 をアップデートした時は、設定ファイル等が初期化されてしまいますので、Narou.rbの設定を反映させるためにもこの作業が必要です。
 
-（narou init コマンドでデータが初期化されるということはありません）
+**（narou init コマンドでデータが初期化されるということはありません）**
 
 <a name="how_to_use"/>[[使い方]] - How to use
 ---------------------------------------
@@ -181,13 +182,11 @@ https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
 |Windows7 64 bit|Ruby 1.9.3    | ◎ |                                                |
 |Windows7 64 bit|Ruby 1.9.2    | × |1.9.2より前は対応していません                   |
 |WindowsXP      |Ruby 1.9.3    | ◎ |                                                |
-|Mac OS X       |Ruby x.x.x    | △ |動作未確認                                      |
-|Linux          |Ruby 1.9.3    | ○ |SL6で軽く確認。folder, browser は動かない       |
+|Mac OS X       |Ruby x.x.x    | △ |動作未確認ですが多分動く                           |
+|Linux          |Ruby 1.9.3    | ◎ |Ubuntu12で確認                                |
 |Cygwin         |Ruby 1.9.3    | × |libyaml入れれば動くかもしれません               |
 
 > ◎：動作確認済み、○：動くが一部に何か問題がありそう、△：多分動くかも、×：動きません
-
-send コマンドに関しては現在 Windows 専用となっております。要望と情報があれば対応します。
 
 ### 端末の自動認識での対応リスト
 
@@ -203,8 +202,8 @@ send コマンドの対応端末。<br />
 |他各種端末/アプリ   |   ？   |USBにつながるタイプならまだ望みはあります                     |
 
 Kobo については暫定で対応しておりますが、動作未確認です。
-Kindle Paperwhite 以外の環境の対応については、以下の情報があれば対応可能です。(Windowsの場合)
-- USB接続した場合のボリュームラベル
+Kindle Paperwhite 以外の環境の対応については、以下の情報があれば対応可能です。
+- USB接続した場合のボリュームラベル(Windowsの場合。LinuxやMacOSXならマウントしたフォルダ名)
 - 書籍データを保存するフォルダ名
 - 対応電子書籍データの種類(.epubかどうか等)
 
