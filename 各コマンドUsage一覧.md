@@ -231,6 +231,7 @@ Usage: narou setting [<name>=<value> ...] [options]
   Global Variable List:
     difftool           文字列       Diffで使うツールのパスを指定する
     difftool.arg       文字列       difftoolで使う引数を設定(オプション)
+    no-color           true/false   表示内容に色を付けない
 
   Example:
     narou setting --list
