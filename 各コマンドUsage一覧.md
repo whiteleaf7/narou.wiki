@@ -24,6 +24,30 @@
 - [narou remove](#narou-remove)
 - [narou freeze](#narou-freeze)
 
+### Usage の見方。
+```plain
+Usage: narou download <target> [<target2> ...] [options]
+```
+
+narou download <target> 部分は必須で、[ ] で囲まれた部分は省略が可能という意味です。
+<target> と <> で囲まれているのは何らかのデータを入れることを意味しています。
+この場合の <target> はダウンロード対象の小説を指定します。
+
+```plain
+例
+narou download n9669bk
+```
+
+[<target2 ...]　とあるのは、指定を複数入力することができることを表しています。
+download は必ず一つは小説を指定し、２個以上入力することができることを意味します。
+
+```
+例
+narou download n9669bk n4259s
+```
+
+[options] はコマンドにオプションが入力できることを意味しています。
+
 ## <a name="narou"/>narou
 ```plain
 Narou.rb ― 小説家になろうダウンローダ＆縦書用整形スクリプト
