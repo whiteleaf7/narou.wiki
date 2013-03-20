@@ -182,9 +182,9 @@ https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
 |Windows7 64 bit|Ruby 1.9.3    | ◎ |                                                |
 |Windows7 64 bit|Ruby 1.9.2    | × |1.9.2より前は対応していません                   |
 |WindowsXP      |Ruby 1.9.3    | ◎ |                                                |
-|Mac OS X       |Ruby x.x.x    | △ |動作未確認ですが多分動く                           |
-|Linux          |Ruby 1.9.3    | ◎ |Ubuntu12で確認                                |
-|Cygwin         |Ruby 1.9.3    | × |現時点で対応予定はありません                      |
+|Mac OS X       |Ruby 1.9.3    | △ |動作未確認ですが多分動く                           |
+|Linux          |Ruby 2.0.0    | ◎ |Ubuntu12で確認                                |
+|Cygwin         |              | × |現時点で対応予定はありません                      |
 
 > ◎：動作確認済み、○：動くが一部に何か問題がありそう、△：多分動くかも、×：動きません
 
