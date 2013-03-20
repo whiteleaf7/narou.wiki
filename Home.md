@@ -180,7 +180,7 @@ https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
 |---------------|--------------|:--:|------------------------------------------------|
 |Windows7 64 bit|Ruby 2.0.0    | ◎ |速いので推奨                                    |
 |Windows7 64 bit|Ruby 1.9.3    | ◎ |                                                |
-|Windows7 64 bit|Ruby 1.9.2    | × |1.9.2より前は対応していません                   |
+|Windows7 64 bit|Ruby 1.9.2    | × |1.9.2以前は対応していません                   |
 |WindowsXP      |Ruby 1.9.3    | ◎ |                                                |
 |Mac OS X       |Ruby 1.9.3    | △ |動作未確認ですが多分動く                           |
 |Linux          |Ruby 2.0.0    | ◎ |Ubuntu12で確認                                |
