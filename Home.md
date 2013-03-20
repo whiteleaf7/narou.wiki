@@ -184,7 +184,7 @@ https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
 |WindowsXP      |Ruby 1.9.3    | ◎ |                                                |
 |Mac OS X       |Ruby x.x.x    | △ |動作未確認ですが多分動く                           |
 |Linux          |Ruby 1.9.3    | ◎ |Ubuntu12で確認                                |
-|Cygwin         |Ruby 1.9.3    | × |libyaml入れれば動くかもしれません               |
+|Cygwin         |Ruby 1.9.3    | × |現時点で対応予定はありません                      |
 
 > ◎：動作確認済み、○：動くが一部に何か問題がありそう、△：多分動くかも、×：動きません
 
