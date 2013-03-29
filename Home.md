@@ -42,7 +42,7 @@ Narou.rb 説明書
 
 <a name="screencapture"/>操作画面 - ScreenCapture
 -------------------------------------------
-![screencapture](images/narou_cap.gif)
+![ScreenCapture](images/narou_cap.gif)
 
 <a name="author"/>作った人 - Author
 ----------------------------------
