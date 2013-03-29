@@ -4,6 +4,7 @@ Home
 Narou.rb 説明書
 --------------
 - [概要](#summary)
+- [操作画面](#screencapture)
 - [作った人](#author)
 - [必須ツール](#require_tools)
 - [インストール](#how_to_install)
@@ -38,6 +39,10 @@ Narou.rb 説明書
 上で説明していない機能もまだあります。（更新された小説のどこが変更されたかを目視するdiffなど）
 
 [縦書き化に際してやっていることのリストを作成しました](http://whiteleaf.hatenablog.com/entry/2013/03/09/Narou.rb%E3%81%AE%E7%B8%A6%E6%9B%B8%E5%8C%96%E3%81%A7%E3%82%84%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8)。結構色々やってます！
+
+<a name="screencapture"/>操作画面 - ScreenCapture
+-------------------------------------------
+![screencapture](images/narou_cap.gif)
 
 <a name="author"/>作った人 - Author
 ----------------------------------
