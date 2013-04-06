@@ -230,3 +230,7 @@ http://ux.getuploader.com/whiteleaf/download/23/ipam.rar
 -----------------------------------------
 
 [ChangeLog](https://github.com/whiteleaf7/narou/blob/master/ChangeLog.md) 参照
+
+----
+
+<small>「小説家になろう」は株式会社ヒナプロジェクトの登録商標です</small>
