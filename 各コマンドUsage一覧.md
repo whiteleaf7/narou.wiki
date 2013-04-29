@@ -279,18 +279,26 @@ Usage: narou inspect [<target> ...]
 
 ## <a name="narou-send"/>narou send
 ```plain
-Usage: narou send <device> <target1> [<target2> ...]
+Usage: narou send <device> [<target1> <target2> ...]
 
-  ・指定した小説の電子書籍データ(.mobi, .kepub.epub)を<device>で指定した端末に送信します。
+  ・<target>で指定した小説の電子書籍データ(.mobi, .kepub.epub)を<device>で指定し
+た端末に送信します。
     <device>には現在 kindle, kobo が指定出来ます。
   ・narou setting device=<device>としておけば、<device>の入力を省略できます。
-    また、convertコマンドで変換時に(端末がPCに接続されていれば)自動でデータを送信するようになります。
+    また、convertコマンドで変換時に(端末がPCに接続されていれば)自動でデータを送
+信するようになります。
+  ・<target>を省略した場合、管理している小説全てのファイルのタイムスタンプを端末
+のものと比べて新しければ送信します。
 
   Example:
     narou send kindle 6
     narou send kobo 6
+
+    # <device>の省略
     narou setting device=kindle
-    narou send 6        # <device>の省略
+    narou send 6
+
+    narou send      # 端末のファイルより新しいファイルがあれば送信
 ```
 
 ## <a name="narou-folder"/>narou folder
