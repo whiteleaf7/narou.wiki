@@ -53,7 +53,7 @@ Narou.rb 説明書
 
 <a name="require_tools"/>必須ツール - Require tools
 ---------------------------------------------------
-* Ruby 1.9.3以上
+* Ruby 1.9.3以上 (32bit版推奨)
 	* Windows: [RubyInstaller](http://rubyinstaller.org/), その他OS: 適当に
 * [AozoraEpub3 1.1.0系(b29以上)](http://www18.atwiki.jp/hmdev/pages/21.html)
 * Java 6以降（AozoraEpub3で必須）
@@ -82,7 +82,7 @@ gem install narou
 
 1. Ruby をインストールします。
 	- [RubyInstaller](http://rubyinstaller.org/)からインストールするのが簡単です。
-	- Download → RubyInstallers の欄にある **Ruby 2.0.0-pX** をダウンロードし、インストールします。
+	- Download → RubyInstallers の欄にある **Ruby 2.0.0-pX** （32bit版）をダウンロードし、インストールします。
 		- 環境変数PATHにパスを通すように設定して下さい。
 2. [AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html) をインストールします。
 	- **AozoraEpub3-1.1.0bXX** をダウロード・解凍し、任意のフォルダにコピーします。
@@ -203,7 +203,7 @@ send コマンドの対応端末。<br />
 |Kindle Paperwhite   |   ◎   |表示の確認も動作確認も済。この端末を元にチューニングしています|
 |Kindle Fire         |   △   |動くかもしれませんが未確認                                    |
 |Kobo シリーズ       |   △   |情報を元に設定してありますが、動作未確認です。多分動きます    |
-|Sony Reader シリーズ|   ？   |情報が全くありません                                          |
+|Sony Reader シリーズ|   ○   |情報を元に設定、動作未確認                                          |
 |他各種端末/アプリ   |   ？   |USBにつながるタイプならまだ望みはあります                     |
 
 Kobo については暫定で対応しておりますが、動作未確認です。
