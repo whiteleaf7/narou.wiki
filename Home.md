@@ -183,9 +183,9 @@ https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
 
 |OS名           |Rubyバージョン|動作|備考                                            |
 |---------------|--------------|:--:|------------------------------------------------|
-|Windows7 64 bit|Ruby 2.0.0    | ◎ |速いので推奨                                    |
-|Windows7 64 bit|Ruby 1.9.3    | ◎ |                                                |
-|Windows7 64 bit|Ruby 1.9.2    | × |1.9.2以前は対応していません                   |
+|Windows7       |Ruby 2.0.0    | ◎ |速いので推奨                                    |
+|Windows7       |Ruby 1.9.3    | ◎ |                                                |
+|Windows7       |Ruby 1.9.2    | × |1.9.2以前は対応していません                   |
 |WindowsXP      |Ruby 1.9.3    | ◎ |                                                |
 |Mac OS X       |Ruby ?.?.?    | ◯ |動くっぽいです                                  |
 |Linux          |Ruby 2.0.0    | ◎ |Ubuntu12で確認                                |
