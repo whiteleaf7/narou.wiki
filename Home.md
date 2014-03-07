@@ -18,11 +18,14 @@ Narou.rb 説明書
 
 <a name="summary"/>概要 - Summary
 ---------------------------------
-このアプリは[小説家になろう](http://syosetu.com/)、[小説を読もう！](http://yomou.syosetu.com/)、[ハーメルン](http://syosetu.org/)、[Arcadia](http://www.mai-net.net/)（理想郷）で公開されている小説の管理、及び電子書籍データへの
+このアプリは[小説家になろう](http://syosetu.com/)、[小説を読もう！](http://yomou.syosetu.com/)で公開されている小説の管理、及び電子書籍データへの
 変換を支援します。縦書き用に特化されており、横書き用に特化されたWEB小説を違和感なく縦書きで読むことが出来るようになります。
 また、校正機能もありますので、小説としての一般的な整形ルールに矯正します。（例：感嘆符のあとにはスペースが必ずくる）
 
 [ノクターンノベルズ](http://noc.syosetu.com/)及び[ムーンライトノベルズ](http://mnlt.syosetu.com/)にも対応しています。
+
+**NEW!!**
+[ハーメルン](http://syosetu.org/)、[Arcadia](http://www.mai-net.net/)（理想郷）にも対応しました！
 
 全てコンソールで操作するCUIアプリケーションです。
 
