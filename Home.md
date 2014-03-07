@@ -171,8 +171,6 @@ narou version
 
 で表示出来ます。
 
-**アップデートをしたときは、 `narou init` コマンドを再度使用し、AozoraEpub3の設定を再設定して下さい。**
-
 <a name="support"/>サポート - Support
 -------------------------------------
 https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
