@@ -190,7 +190,7 @@ https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
 |WindowsXP      |Ruby 1.9.3    | ◎ |                                                |
 |Mac OS X       |Ruby ?.?.?    | ◎ |動きます                                  |
 |Linux          |Ruby 2.0.0    | ◎ |Ubuntu12で確認                                |
-|Cygwin         |              | ◎ |動きます                      |
+|Cygwin         |Ruby 1.9.3    | ◎ |動きます                      |
 
 > ◎：動作確認済み、○：動くが一部に何か問題がありそう、△：多分動くかも、×：動きません
 
