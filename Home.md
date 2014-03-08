@@ -188,11 +188,13 @@ https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
 |Windows7       |Ruby 1.9.3    | ◎ |                                                |
 |Windows7       |Ruby 1.9.2    | × |1.9.2以前は対応していません                   |
 |WindowsXP      |Ruby 1.9.3    | ◎ |                                                |
-|Mac OS X       |Ruby ?.?.?    | ◯ |動くっぽいです                                  |
+|Mac OS X       |Ruby ?.?.?    | ◎ |動きます                                  |
 |Linux          |Ruby 2.0.0    | ◎ |Ubuntu12で確認                                |
-|Cygwin         |              | × |現時点で対応予定はありません                      |
+|Cygwin         |              | ◎ |動きます                      |
 
 > ◎：動作確認済み、○：動くが一部に何か問題がありそう、△：多分動くかも、×：動きません
+
+ここに載っているのは一部です。載っていなくても動く可能性はあります。
 
 ### 端末の自動認識での対応リスト
 
