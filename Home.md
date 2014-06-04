@@ -25,7 +25,7 @@ Narou.rb 説明書
 [ノクターンノベルズ](http://noc.syosetu.com/)及び[ムーンライトノベルズ](http://mnlt.syosetu.com/)にも対応しています。
 
 **NEW!!**
-[ハーメルン](http://syosetu.org/)、[Arcadia](http://www.mai-net.net/)（理想郷）にも対応しました！
+[ハーメルン](http://syosetu.org/)、[Arcadia](http://www.mai-net.net/)（理想郷）、[暁](http://www.akatsuki-novels.com/)にも対応しました！
 
 全てコンソールで操作するCUIアプリケーションです。
 
