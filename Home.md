@@ -56,8 +56,10 @@ Narou.rb 説明書
 
 <a name="require_tools"/>必須ツール - Require tools
 ---------------------------------------------------
-* Ruby 1.9.3以上 (32bit版推奨)
-	* Windows: [RubyInstaller](http://rubyinstaller.org/), その他OS: 適当に
+* Ruby 1.9.3以上
+	* Windows: [RubyInstaller](http://rubyinstaller.org/) (32bit版推奨)
+	* Mac: 最近のなら最初からRubyが入ってるのでそれでOK
+	* Linux: 適当に
 * [AozoraEpub3 1.1.0系(b29以上)](http://www18.atwiki.jp/hmdev/pages/21.html)
 * Java 6以降（AozoraEpub3で必須）
 * [kindlegen 2.8以降](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211)
@@ -70,7 +72,7 @@ gem install narou
 ```
 でインストール出来ます。`narou` とタイプしてヘルプを参照して下さい。
 
-> Linux等のOSでは `sudo gem install narou` とする必要があるかもしれません。
+> Mac、Linuxでは `sudo gem install narou` としてインストールして下さい。
 
 *****
 
@@ -80,7 +82,7 @@ gem install narou
 ただし、AozoraEpub3 に関してだけは Narou.rb 用に別途新規インストールすることをオススメします。
 それはこのアプリケーションが AozoraEpub3 用の構成ファイルを書き換えるからです。
 
-> * Windowsユーザを対象に説明します。他のOSの場合は適宜読み替えて下さい。
+> * Windowsユーザを対象に説明します。他のOSの場合は適宜読み替えて下さい。Macは最初からRubyが入ってるので1番はスキップして下さい
 > * 3番のkindlegenのインストールはKindleを使わない方は必要ありません。
 
 1. Ruby をインストールします。
