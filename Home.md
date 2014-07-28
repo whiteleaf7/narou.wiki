@@ -102,7 +102,7 @@ gem install narou
 	
 	と入力します。
 
-        > Mac、Linuxでは `sudo gem install narou` としてインストールして下さい。
+	> Mac、Linuxでは `sudo gem install narou` としてインストールして下さい。
 5. 小説を管理するために好きな場所にフォルダを作成し、そのフォルダを初期化します。
 	ここでは **C:\MyNovel** を管理用フォルダとして作成することで話を進めます。4.で立ち上げたコンソールで、
 	```plain
