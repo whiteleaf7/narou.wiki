@@ -191,12 +191,13 @@ https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
 |Windows7       |Ruby 2.0.0    | ◎ |速いので推奨                                    |
 |Windows7       |Ruby 1.9.3    | ◎ |                                                |
 |Windows7       |Ruby 1.9.2    | × |1.9.2以前は対応していません                   |
-|WindowsXP      |Ruby 1.9.3    | ◎ |                                                |
-|Mac OS X       |Ruby ?.?.?    | ◎ |動きます                                  |
+|Mac OS X       |Ruby 2.0.0    | ◎ |動きます                                  |
 |Linux          |Ruby 2.0.0    | ◎ |Ubuntu12で確認                                |
 |Cygwin         |Ruby 1.9.3    | ◎ |動きます                      |
+|Windows7       |JRuby 1.7.13  | ○ |Narou.rb v.1.6.0から対応。動作は問題ないがcmd.exeだと表示が化ける |
+|Mac OS X       |JRuby 1.7.13  | ◎ |Narou.rb v.1.6.0から対応      |
 
-> ◎：動作確認済み、○：動くが一部に何か問題がありそう、△：多分動くかも、×：動きません
+> ◎：動作確認済み、○：動くが一部怪しいところがあるかも、△：多分動くかも、×：動きません
 
 ここに載っているのは一部です。載っていなくても動く可能性はあります。
 
