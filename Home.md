@@ -191,7 +191,8 @@ https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
 |Windows7       |Ruby 2.0.0    | ◎ |速いので推奨                                    |
 |Windows7       |Ruby 1.9.3    | ◎ |                                                |
 |Windows7       |Ruby 1.9.2    | × |1.9.2以前は対応していません                   |
-|Mac OS X       |Ruby 2.0.0    | ◎ |動きます                                  |
+|Mac OS X       |Ruby 2.2.0    | ◎ |動きます                                  |
+|Mac OS X       |Ruby 2.0.0    | ◎ |                                         |
 |Linux          |Ruby 2.0.0    | ◎ |Ubuntu12で確認                                |
 |Cygwin         |Ruby 1.9.3    | ◎ |動きます                      |
 |Windows7       |JRuby 1.7.13  | ○ |Narou.rb v.1.6.0から対応。動作は問題ないがcmd.exeだと表示が化ける |
