@@ -195,7 +195,7 @@ https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
 |Mac OS X       |Ruby 2.0.0    | ◎ |                                         |
 |Linux          |Ruby 2.0.0    | ◎ |Ubuntu12で確認                                |
 |Cygwin         |Ruby 1.9.3    | ◎ |動きます                      |
-|Windows7       |JRuby 1.7.13  | ◎ |Narou.rb v.1.6.0から対応。<br />環境変数JAVA_OPTSに-Dfile.encoding=UTF8を設定 |
+|Windows7       |JRuby 1.7.13  | ◎ |Narou.rb v.1.6.0から対応。環境変数JAVA_OPTSに<br />-Dfile.encoding=UTF8を設定する必要あり |
 |Mac OS X       |JRuby 1.7.13  | ◎ |Narou.rb v.1.6.0から対応      |
 
 > ◎：動作確認済み、○：動くが一部怪しいところがあるかも、△：多分動くかも、×：動きません
