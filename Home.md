@@ -61,7 +61,7 @@ Narou.rb 説明書
 	* Mac: 最近のなら最初からRubyが入ってるのでそれでOK
 	* Linux: 適当に
 * [AozoraEpub3 1.1.0系(b29以上)](http://www18.atwiki.jp/hmdev/pages/21.html)
-* Java 6以降（AozoraEpub3で必須）
+* Java 6以降（AozoraEpub3で必須） 6でエラーになる小説の存在が確認されています。Java7のインストールを推奨
 * [kindlegen 2.8以降](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) (Kindleを使うなら)
 
 <a name="how_to_install"/>インストール - How to install
