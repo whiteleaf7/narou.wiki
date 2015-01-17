@@ -56,12 +56,12 @@ Narou.rb 説明書
 
 <a name="require_tools"/>必須ツール - Require tools
 ---------------------------------------------------
-* Ruby 1.9.3以上
+* Ruby 2.1.0以上
 	* Windows: [RubyInstaller](http://rubyinstaller.org/) (32bit版推奨)
-	* Mac: 最近のなら最初からRubyが入ってるのでそれでOK
-	* Linux: 適当に
+	* Mac: Homebrew で最新を入れることを推奨
+	* Linux: ソースからビルドするなり
 * [AozoraEpub3 1.1.0系(b29以上)](http://www18.atwiki.jp/hmdev/pages/21.html)
-* Java 6以降（AozoraEpub3で必須） 6でエラーになる小説の存在が確認されています。Java7のインストールを推奨
+* Java7（AozoraEpub3で必須） Java6でエラーになる小説の存在が確認されています。Java7のインストールを推奨
 * [kindlegen 2.8以降](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) (Kindleを使うなら)
 
 <a name="how_to_install"/>インストール - How to install
@@ -72,7 +72,7 @@ gem install narou
 ```
 でインストール出来ます。`narou` とタイプしてヘルプを参照して下さい。
 
-> Mac、Linuxでは `sudo gem install narou` としてインストールして下さい。
+> Mac、Linuxでは `sudo gem install narou` としてインストールして下さい。Homebrew でインストールした場合は sudo は不要です。
 
 *****
 
@@ -82,13 +82,14 @@ gem install narou
 ただし、AozoraEpub3 に関してだけは Narou.rb 用に別途新規インストールすることをオススメします。
 それはこのアプリケーションが AozoraEpub3 用の構成ファイルを書き換えるからです。
 
-> * Windowsユーザを対象に説明します。他のOSの場合は適宜読み替えて下さい。Macは最初からRubyが入ってるので1番はスキップして下さい
+> * Windowsユーザを対象に説明します。他のOSの場合は適宜読み替えて下さい。
 > * 3番のkindlegenのインストールはKindleを使わない方は必要ありません。
 
+0. [Java7](https://www.java.com/ja/download/manual_java7.jsp) をインストール。（入ってなければ）
 1. Ruby をインストールします。
-	- [RubyInstaller](http://rubyinstaller.org/)からインストールするのが簡単です。
-	- Download → RubyInstallers の欄にある **Ruby 2.0.0-pX** （32bit版）をダウンロードし、インストールします。
-		- 環境変数PATHにパスを通すように設定して下さい。
+	- [RubyInstaller](http://rubyinstaller.org/)からインストールするのが簡単です。（RubyInstaller以外は動作確認はしていません）
+	- Download → RubyInstallers の欄にある **Ruby 2.1.5** （x64がついてないほう）をダウンロードし、インストールします。
+		- 途中で「環境変数PATHにパスを通す」というチェックボックスが出てくるのでチェックして下さい。
 2. [AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html) をインストールします。
 	- **AozoraEpub3-1.1.0bXX** をダウロード・解凍し、任意のフォルダにコピーします。
 	- インストールしたフォルダを覚えておきましょう。3.及び5.で必要になります。
@@ -101,18 +102,16 @@ gem install narou
 	```
 	
 	と入力します。
-
-	> Mac、Linuxでは `sudo gem install narou` としてインストールして下さい。
 5. 小説を管理するために好きな場所にフォルダを作成し、そのフォルダを初期化します。
-	ここでは **C:\MyNovel** を管理用フォルダとして作成することで話を進めます。4.で立ち上げたコンソールで、
+	ここでは例えとして **C:\MyNovel** を管理用フォルダとして作成することで話を進めます。4.で立ち上げたコンソールで、
 	```plain
-	> cd c:/
-	> mkdir MyNovel
-	> cd MyNovel
-	> narou init
+	cd c:/
+	mkdir MyNovel
+	cd MyNovel
+	narou init
 	```
 	
-	と順番に入力します(> は入力する必要はありません)。`narou init`を入力したら、AozoraEpub3 のフォルダの入力を求められますので、
+	と順番に入力します。`narou init`を入力したら、AozoraEpub3 のフォルダの入力を求められますので、
 2.でインストールしたフォルダを入力して下さい(コンソールにエクスプローラからフォルダをドラッグで入力出来ます）。
 	
 	以下に narou init からのコンソールの表示例を記述します。
@@ -134,7 +133,7 @@ gem install narou
 	～～ 以下略 ～～
 	```
 
-これで **C:\MyNovel** 以下のフォルダでNarou.rbの各種コマンドが使用できるようになります。
+これで **C:\MyNovel** フォルダの中でNarou.rbの各種コマンドが使用できるようになります。
 
 <a name="attention"/>注意 - Attention
 -----------------------------------
@@ -188,15 +187,14 @@ https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
 
 |OS名           |Rubyバージョン|動作|備考                                            |
 |---------------|--------------|:--:|------------------------------------------------|
-|Windows7       |Ruby 2.0.0    | ◎ |速いので推奨                                    |
-|Windows7       |Ruby 1.9.3    | ◎ |                                                |
+|Windows7       |Ruby 2.1.5    | ◎ |速いので推奨                                    |
 |Windows7       |Ruby 1.9.2    | × |1.9.2以前は対応していません                   |
 |Mac OS X       |Ruby 2.2.0    | ◎ |2.0に比べてかなり速いので入れられればオススメ    |
 |Mac OS X       |Ruby 2.0.0    | ◎ |                                         |
 |Linux          |Ruby 2.0.0    | ◎ |Ubuntu12で確認                                |
 |Cygwin         |Ruby 1.9.3    | ◎ |動きます                      |
-|Windows7       |JRuby 1.7.13  | ◎ |Narou.rb v.1.6.0から対応。環境変数JAVA_OPTSに-Dfile.encoding=UTF8を設定する必要あり |
-|Mac OS X       |JRuby 1.7.13  | ◎ |Narou.rb v.1.6.0から対応      |
+|Windows7       |JRuby 1.7.13  | ○ |Narou.rb v.1.6.0から対応。環境変数JAVA_OPTSに-Dfile.encoding=UTF8を設定する必要あり |
+|Mac OS X       |JRuby 1.7.13  | ○ |Narou.rb v.1.6.0から対応      |
 
 > ◎：動作確認済み、○：動くが一部怪しいところがあるかも、△：多分動くかも、×：動きません
 
@@ -209,17 +207,19 @@ send コマンドの対応端末。<br />
 
 |電子書籍端末名      |対応状況|備考                                                          |
 |--------------------|:------:|--------------------------------------------------------------|
-|Kindle Paperwhite   |   ◎   |表示の確認も動作確認も済。この端末を元にチューニングしています|
-|Kindle Fire         |   △   |動くかもしれませんが未確認                                    |
-|Kobo シリーズ       |   △   |情報を元に設定してありますが、動作未確認です。多分動きます    |
+|Kindle Paperwhite   |   ◎   |表示の確認も動作確認も済  |
+|Kindle Voyage   |   ◎   |表示の確認も動作確認も済。この端末を元にチューニングしています|
+|Kindle Fire         |   ×   |動かないらしい。情報不足                                    |
+|Kobo シリーズ       |   ○   |情報を元に設定してありますが、動作未確認です。多分動きます    |
 |Sony Reader シリーズ|   ○   |情報を元に設定、動作未確認                                          |
 |他各種端末/アプリ   |   ？   |USBにつながるタイプならまだ望みはあります                     |
 
-Kobo については暫定で対応しておりますが、動作未確認です。
-Kindle Paperwhite 以外の環境の対応については、以下の情報があれば対応可能です。
+Kindle 以外については端末を所有していないため動作未確認ですが、動いてるようです。
+Kindle 以外の環境の対応については、以下の情報があれば対応可能です。
 - USB接続した場合のボリュームラベル(Windowsの場合。LinuxやMacOSXならマウントしたフォルダ名)
 - 書籍データを保存するフォルダ名
 - 対応電子書籍データの種類(.epubかどうか等)
+- その他端末を認識するために必要そうな情報があれば
 
 <a name="about_dmincho_font"/>添付のDMincho.ttfについて - About DMincho font
 ---------------------------------------------------------------------------
