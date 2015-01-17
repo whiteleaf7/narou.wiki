@@ -6,6 +6,11 @@
 **情報がちょっと古いです。最新の情報は実際に `narou <command> -h` を実行して確認して下さい。
 また、更新履歴にも細かい使い方が書いてあります。**
 
+```plain
+narou download -h
+narou u -h
+```
+
 <br><br><br><br><br>
 
 ====
