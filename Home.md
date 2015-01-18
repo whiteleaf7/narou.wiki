@@ -83,27 +83,27 @@ gem install narou
 それはこのアプリケーションが AozoraEpub3 用の構成ファイルを書き換えるからです。
 
 > * Windowsユーザを対象に説明します。他のOSの場合は適宜読み替えて下さい。
-> * 3番のkindlegenのインストールはKindleを使わない方は必要ありません。
+> * 4番のkindlegenのインストールはKindleを使わない方は必要ありません。
 
-0. [Java7](https://www.java.com/ja/download/manual_java7.jsp) をインストール。（入ってなければ）
-1. Ruby をインストールします。
+1. [Java7](https://www.java.com/ja/download/manual_java7.jsp) をインストール。（入ってなければ）
+2. Ruby をインストールします。
 	- [RubyInstaller](http://rubyinstaller.org/)からインストールするのが簡単です。（RubyInstaller以外は動作確認はしていません）
 	- Download → RubyInstallers の欄にある **Ruby 2.1.5** （x64がついてないほう）をダウンロードし、インストールします。
 		- 途中で「環境変数PATHにパスを通す」というチェックボックスが出てくるのでチェックして下さい。
-2. [AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html) をインストールします。
+3. [AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html) をインストールします。
 	- **AozoraEpub3-1.1.0bXX** をダウロード・解凍し、任意のフォルダにコピーします。
-	- インストールしたフォルダを覚えておきましょう。3.及び5.で必要になります。
-3. [kindlegen](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) をインストールします。
+	- インストールしたフォルダを覚えておきましょう。4.及び6.で必要になります。
+4. [kindlegen](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) をインストールします。
 	- *I agree to terms of use* にチェックを入れ、 **KindleGen v2.x for Windows (XP, Vista, 7)** をダウンロードし、解凍します。
 	- kindlegen.exe を **AozoraEpub3 をインストールしたフォルダにコピー** します。
-4. Narou.rb をインストールします。コンソールを立ち上げ（Winキー+R→cmd と入力すれば立ち上がります）、
+5. Narou.rb をインストールします。コンソールを立ち上げ（Winキー+R→cmd と入力すれば立ち上がります）、
 	```
 	gem install narou
 	```
 	
 	と入力します。
-5. 小説を管理するために好きな場所にフォルダを作成し、そのフォルダを初期化します。
-	ここでは例えとして **C:\MyNovel** を管理用フォルダとして作成することで話を進めます。4.で立ち上げたコンソールで、
+6. 小説を管理するために好きな場所にフォルダを作成し、そのフォルダを初期化します。
+	ここでは例えとして **C:\MyNovel** を管理用フォルダとして作成することで話を進めます。5.で立ち上げたコンソールで、
 	```plain
 	cd c:/
 	mkdir MyNovel
