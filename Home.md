@@ -137,12 +137,16 @@ gem install narou
 
 <a name="attention"/>注意 - Attention
 -----------------------------------
-**Narou.rb、AozoraEpub3をアップデートした時の注意**
+**AozoraEpub3をアップデートした時の注意**
 
 `narou init` をしたフォルダで、再度 `narou init` コマンドを実行し、AozoraEpub3 の設定を反映させて下さい。
 特に AozoraEpub3 をアップデートした時は、設定ファイル等が初期化されてしまいますので、Narou.rbの設定を反映させるためにもこの作業が必要です。
 
 **（narou init コマンドでデータが初期化されるということはありません）**
+
+**Ruby本体をアップデートした時の注意**
+
+Narou.rb は Ruby 本体の RubyGems というもので管理されています。Ruby 本体をアップデートした場合、RubyGems の状態もまっさらになりますので、 `gem install narou` を再度実行し新しく Narou.rb を入れなおして下さい。小説データは別のところで管理していますので、Ruby や Narou.rb のバージョンに関係なく扱うことが出来ます。
 
 <a name="how_to_use"/>[[使い方]] - How to use
 ---------------------------------------
