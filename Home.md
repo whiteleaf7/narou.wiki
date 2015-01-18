@@ -58,7 +58,7 @@ Narou.rb 説明書
 ---------------------------------------------------
 * Ruby 2.1.0以上
 	* Windows: [RubyInstaller](http://rubyinstaller.org/) (32bit版推奨)
-	* Mac: Homebrew で最新を入れることを推奨
+	* Mac: rbenvやrvmで最新を入れることを推奨
 	* Linux: ソースからビルドするなり
 * [AozoraEpub3 1.1.0系(b29以上)](http://www18.atwiki.jp/hmdev/pages/21.html)
 * Java7以上（AozoraEpub3で必須）
@@ -72,7 +72,7 @@ gem install narou
 ```
 でインストール出来ます。`narou` とタイプしてヘルプを参照して下さい。
 
-> Mac、Linuxでは `sudo gem install narou` としてインストールして下さい。Homebrew でインストールした場合は sudo は不要です。
+> Mac、Linuxでは `sudo gem install narou` としてインストールして下さい。rbenv等でインストールした場合は sudo は不要です。
 
 *****
 
