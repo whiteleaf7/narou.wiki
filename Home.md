@@ -200,14 +200,11 @@ https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
 
 |OS名           |Rubyバージョン|動作|備考                                            |
 |---------------|--------------|:--:|------------------------------------------------|
+|Windows8.1       |Ruby 2.1.5    | ？ |確認中                                    |
 |Windows7       |Ruby 2.1.5    | ◎ |速いので推奨                                    |
-|Windows7       |Ruby 1.9.2    | × |1.9.2以前は対応していません                   |
 |Mac OS X       |Ruby 2.2.0    | ◎ |2.0に比べてかなり速いので入れられればオススメ    |
-|Mac OS X       |Ruby 2.0.0    | ◎ |                                         |
-|Linux          |Ruby 2.0.0    | ◎ |Ubuntu12で確認                                |
-|Cygwin         |Ruby 1.9.3    | ◎ |動きます                      |
-|Windows7       |JRuby 1.7.13  | ○ |Narou.rb v.1.6.0から対応。環境変数JAVA_OPTSに-Dfile.encoding=UTF8を設定する必要あり |
-|Mac OS X       |JRuby 1.7.13  | ○ |Narou.rb v.1.6.0から対応      |
+|Linux          |Ruby 2.2.0    | ◎ |普段使ってないので確認はあまりしていません         |
+|Cygwin         |Ruby 2.2.0    | △ |？                      |
 
 > ◎：動作確認済み、○：動くが一部怪しいところがあるかも、△：多分動くかも、×：動きません
 
