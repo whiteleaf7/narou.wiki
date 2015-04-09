@@ -50,7 +50,6 @@ Narou.rb 説明書
 <a name="author"/>作った人 - Author
 ----------------------------------
 * whiteleaf
-* Twitter: https://twitter.com/sasalove7
 * Blog: http://whiteleaf.hatenablog.com/
 * GitHub: https://github.com/whiteleaf7/narou
 
