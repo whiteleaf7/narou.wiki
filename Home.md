@@ -55,7 +55,7 @@ Narou.rb 説明書
 
 <a name="require_tools"/>必須ツール - Require tools
 ---------------------------------------------------
-* Ruby 2.1.0以上
+* Ruby 2.1.0以上(できるだけ最新版推奨）
 	* Windows: [RubyInstaller](http://rubyinstaller.org/) (32bit版推奨)
 	* Mac: rbenvやrvmで最新を入れることを推奨
 	* Linux: ソースからビルドするなり
@@ -87,7 +87,7 @@ gem install narou
 1. [Java7](https://www.java.com/ja/download/manual_java7.jsp) をインストール。（入ってなければ）
 2. Ruby をインストールします。
 	- [RubyInstaller](http://rubyinstaller.org/)からインストールするのが簡単です。（RubyInstaller以外は動作確認はしていません）
-	- Download → RubyInstallers の欄にある **Ruby 2.1.5** （x64がついてないほう）をダウンロードし、インストールします。
+	- Download → RubyInstallers の欄にある **Ruby 2.2.1** （x64がついてないほう）をダウンロードし、インストールします。
 		- 途中で「環境変数PATHにパスを通す」というチェックボックスが出てくるのでチェックして下さい。
 3. [AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html) をインストールします。
 	- **AozoraEpub3-1.1.0bXX** をダウロード・解凍し、任意のフォルダにコピーします。
@@ -199,8 +199,8 @@ https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
 
 |OS名           |Rubyバージョン|動作|備考                                            |
 |---------------|--------------|:--:|------------------------------------------------|
-|Windows8.1       |Ruby 2.1.5    | ？ |確認中                                    |
-|Windows7       |Ruby 2.1.5    | ◎ |速いので推奨                                    |
+|Windows8.1       |Ruby 2.2.1    | ◎ |                                    |
+|Windows7       |Ruby 2.2.1    | ◎ |速いので推奨                                    |
 |Mac OS X       |Ruby 2.2.0    | ◎ |2.0に比べてかなり速いので入れられればオススメ    |
 |Linux          |Ruby 2.2.0    | ◎ |普段使ってないので確認はあまりしていません         |
 |Cygwin         |Ruby 2.2.0    | △ |？                      |
