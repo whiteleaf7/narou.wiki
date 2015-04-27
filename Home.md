@@ -90,7 +90,7 @@ gem install narou
 	- Download → RubyInstallers の欄にある **Ruby 2.2.1** （x64がついてないほう）をダウンロードし、インストールします。
 		- 途中で「環境変数PATHにパスを通す」というチェックボックスが出てくるのでチェックして下さい。
 3. [AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html) をインストールします。
-	- **AozoraEpub3-1.1.0bXX** をダウロード・解凍し、任意のフォルダにコピーします。
+	- **AozoraEpub3-1.1.0bXX** をダウロード・解凍し、任意のフォルダにコピーします。（フォルダ名には日本語を含めないでください）
 	- インストールしたフォルダを覚えておきましょう。4.及び6.で必要になります。
 4. [kindlegen](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) をインストールします。
 	- *I agree to terms of use* にチェックを入れ、 **KindleGen v2.x for Windows (XP, Vista, 7)** をダウンロードし、解凍します。
