@@ -87,7 +87,7 @@ gem install narou
 1. [Java7](https://www.java.com/ja/download/manual_java7.jsp) をインストール。（入ってなければ）
 2. Ruby をインストールします。
 	- [RubyInstaller](http://rubyinstaller.org/)からインストールするのが簡単です。（RubyInstaller以外は動作確認はしていません）
-	- Download → RubyInstallers の欄にある **Ruby 2.2.1** （x64がついてないほう）をダウンロードし、インストールします。
+	- Download → RubyInstallers の欄にある **Ruby 2.2.x** （x64がついてないほう）をダウンロードし、インストールします。
 		- 途中で「環境変数PATHにパスを通す」というチェックボックスが出てくるのでチェックして下さい。
 3. [AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html) をインストールします。
 	- **AozoraEpub3-1.1.0bXX** をダウロード・解凍し、任意のフォルダにコピーします。（フォルダ名には日本語を含めないでください）
