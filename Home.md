@@ -84,7 +84,7 @@ gem install narou
 > * Windowsユーザを対象に説明します。他のOSの場合は適宜読み替えて下さい。
 > * 4番のkindlegenのインストールはKindleを使わない方は必要ありません。
 
-1. [Java7](https://www.java.com/ja/download/manual_java7.jsp) をインストール。（入ってなければ）
+1. [Java8](https://www.java.com/ja/download/manual.jsp) をインストール。（入ってなければ）
 2. Ruby をインストールします。
 	- [RubyInstaller](http://rubyinstaller.org/)からインストールするのが簡単です。（RubyInstaller以外は動作確認はしていません）
 	- Download → RubyInstallers の欄にある **Ruby 2.2.x** （x64がついてないほう）をダウンロードし、インストールします。
