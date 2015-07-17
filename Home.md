@@ -22,12 +22,15 @@ Narou.rb 説明書
 変換を支援します。縦書き用に特化されており、横書き用に特化されたWEB小説を違和感なく縦書きで読むことが出来るようになります。
 また、校正機能もありますので、小説としての一般的な整形ルールに矯正します。（例：感嘆符のあとにはスペースが必ずくる）
 
-[ノクターンノベルズ](http://noc.syosetu.com/)及び[ムーンライトノベルズ](http://mnlt.syosetu.com/)にも対応しています。
+対応小説サイト：
++ 小説家になろう（小説を読もう） http://syosetu.com/
++ ノクターンノベルズ http://noc.syosetu.com/
++ ムーンライトノベルズ http://mnlt.syosetu.com/
++ ハーメルン http://syosetu.org/
++ Arcadia http://www.mai-net.net/
++ 暁 http://www.akatsuki-novels.com/
 
-**NEW!!**
-[ハーメルン](http://syosetu.org/)、[Arcadia](http://www.mai-net.net/)（理想郷）、[暁](http://www.akatsuki-novels.com/)にも対応しました！
-
-全てコンソールで操作するCUIアプリケーションです。
+コンソールで操作するアプリケーションですが、ブラウザを使って直感的に操作することができる WEB UI を搭載！
 
 簡単にまとめると以下の様なことが出来ます。
 
@@ -41,7 +44,6 @@ Narou.rb 説明書
 
 上で説明していない機能もまだあります。（更新された小説のどこが変更されたかを目視するdiffなど）
 
-[縦書き化に際してやっていることのリストを作成しました](http://whiteleaf.hatenablog.com/entry/2013/03/09/Narou.rb%E3%81%AE%E7%B8%A6%E6%9B%B8%E5%8C%96%E3%81%A7%E3%82%84%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8)。結構色々やってます！
 
 <a name="screencapture"/>操作画面 - ScreenCapture
 -------------------------------------------
