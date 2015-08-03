@@ -8,7 +8,7 @@ narou d n4830bu
 narou d "http://www.mai-net.net/bbs/sst/sst.php?act=dump&cate=tiraura&all=24734"
 ```
 
-**メモ***
+**メモ**
 
 Arcadiaのアドレスは " " で囲もう。
 
