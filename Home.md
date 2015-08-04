@@ -30,7 +30,7 @@ Narou.rb 説明書
 + Arcadia http://www.mai-net.net/
 + 暁 http://www.akatsuki-novels.com/
 
-コンソールで操作するアプリケーションですが、ブラウザを使って直感的に操作することができる WEB UI も搭載！
+コンソールで操作するアプリケーションですが、ブラウザを使って直感的に操作することができる WEB UI も搭載！（[デモページ](http://whiteleaf7.github.io/narou/demo/)）
 
 簡単にまとめると以下の様なことが出来ます。
 
