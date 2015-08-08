@@ -58,7 +58,7 @@ Narou.rb 説明書
 	* Windows: [RubyInstaller](http://rubyinstaller.org/) (32bit版推奨)
 	* Mac: rbenvやrvmで最新を入れることを推奨
 	* Linux: ソースからビルドするなり
-* [AozoraEpub3 1.1.0系(b29以上)](http://www18.atwiki.jp/hmdev/pages/21.html)
+* [AozoraEpub3 1.1.0系(b41以上)](http://www18.atwiki.jp/hmdev/pages/21.html)
 * Java8以上（できるだけ最新を推奨）
 * [kindlegen 2.8以降](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) (Kindleを使うなら)
 
