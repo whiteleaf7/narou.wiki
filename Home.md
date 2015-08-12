@@ -44,6 +44,7 @@ Narou.rb 説明書
 
 <a name="screencapture"/>操作画面 - ScreenCapture
 -------------------------------------------
+![WEB UI ScreenCapture](https://raw.github.com/wiki/whiteleaf7/narou/images/webui_cap.png)
 ![ScreenCapture](https://raw.github.com/wiki/whiteleaf7/narou/images/narou_cap.gif)
 
 <a name="author"/>作った人 - Author
