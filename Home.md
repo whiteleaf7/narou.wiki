@@ -104,15 +104,6 @@ gem install narou
 	  ```
 	
 	  と入力します。
-
-	- もし
-	  > Gem::RemoteFetcher::FetchError: SSL_connect returned=1 errno=0 state=SSLv3 read server certificate B: certificate verify failed
-
-	  と表示されてインストール出来ない場合、[こちら](http://qiita.com/shimoju/items/394818b4989b94680aaf)の対処方法を実践するか、もしくは
-	  ```
-	  gem sources --add http://s3.amazonaws.com/production.s3.rubygems.org/
-	  ```
-	  と入力してから、再度 `gem install narou` を実行して下さい。
 6. 小説を管理するために好きな場所にフォルダを作成し、そのフォルダを初期化します。
 	ここでは例えとして **C:\MyNovel** を管理用フォルダとして作成することで話を進めます。5.で立ち上げたコンソールで、
 	```plain
