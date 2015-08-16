@@ -84,7 +84,8 @@ gem install narou
 > * Windowsユーザを対象に説明します。他のOSの場合は適宜読み替えて下さい。
 > * 4番のkindlegenのインストールはKindleを使わない方は必要ありません。
 
-1. [Java8](https://www.java.com/ja/download/manual.jsp) をインストール。（入ってなければ）
+1. Java8 をインストールします。
+	- [公式サイト](https://www.java.com/ja/download/manual.jsp) から使用しているOS用のファイルをダウンロードして、インストールします。
 2. Ruby をインストールします。
 	- [RubyInstaller](http://rubyinstaller.org/)からインストールするのが簡単です。（RubyInstaller以外は動作確認はしていません）
 	- Download → RubyInstallers の欄にある **Ruby 2.2.x** （x64がついてないほう）をダウンロードし、インストールします。
@@ -95,21 +96,23 @@ gem install narou
 4. [kindlegen](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) をインストールします。
 	- *I agree to terms of use* にチェックを入れ、 **KindleGen v2.x for Windows (XP, Vista, 7)** をダウンロードし、解凍します。
 	- kindlegen.exe を **AozoraEpub3 をインストールしたフォルダにコピー** します。
-5. Narou.rb をインストールします。コンソールを立ち上げ（Winキー+R→cmd と入力すれば立ち上がります）、
-	```
-	gem install narou
-	```
+5. Narou.rb をインストールします。
+	- 下記の手順でコンソールから直接インストールをします。
+	- コンソールを立ち上げ（Winキーを押しながらRキーを押して「ファイル名を指定して実行」に cmd と入力すれば立ち上がります）、
+	  ```
+	  gem install narou
+	  ```
 	
-	と入力します。
+	  と入力します。
 
-	もし
-	> Gem::RemoteFetcher::FetchError: SSL_connect returned=1 errno=0 state=SSLv3 read server certificate B: certificate verify failed
+	- もし
+	  > Gem::RemoteFetcher::FetchError: SSL_connect returned=1 errno=0 state=SSLv3 read server certificate B: certificate verify failed
 
-	と表示されてインストール出来ない場合、[こちら](http://qiita.com/shimoju/items/394818b4989b94680aaf)の対処方法を実践するか、もしくは
-	```
-	gem sources --add http://s3.amazonaws.com/production.s3.rubygems.org/
-	```
-	と入力してから、再度 `gem install narou` を実行して下さい。
+	  と表示されてインストール出来ない場合、[こちら](http://qiita.com/shimoju/items/394818b4989b94680aaf)の対処方法を実践するか、もしくは
+	  ```
+	  gem sources --add http://s3.amazonaws.com/production.s3.rubygems.org/
+	  ```
+	  と入力してから、再度 `gem install narou` を実行して下さい。
 6. 小説を管理するために好きな場所にフォルダを作成し、そのフォルダを初期化します。
 	ここでは例えとして **C:\MyNovel** を管理用フォルダとして作成することで話を進めます。5.で立ち上げたコンソールで、
 	```plain
