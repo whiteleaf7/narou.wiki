@@ -148,7 +148,7 @@ gem install narou
 
 **Ruby本体をアップデートした時の注意**
 
-Narou.rb は Ruby 本体の RubyGems というもので管理されています。Ruby 本体をアップデートした場合、RubyGems の状態もまっさらになりますので、 `gem install narou` を再度実行し新しく Narou.rb を入れなおして下さい。小説データは別のところで管理していますので、Ruby や Narou.rb のバージョンに関係なく扱うことが出来ます。
+Narou.rb は Ruby 本体の RubyGem というもので管理されています。Ruby 本体をアップデートした場合、RubyGem の状態もまっさらになりますので、 `gem install narou` を再度実行し新しく Narou.rb を入れなおして下さい。小説データは別のところで管理していますので、Ruby や Narou.rb のバージョンに関係なく扱うことが出来ます。
 
 <a name="how_to_use"/>[[使い方]] - How to use
 ---------------------------------------
