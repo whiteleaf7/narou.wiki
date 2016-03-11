@@ -126,7 +126,7 @@ gem install narou
 	<img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/cmd_narou_init_1.png" width="350">
 
 	`narou init`を入力したら、AozoraEpub3 のフォルダの入力を求められるので、
-3.でコピーしたフォルダを入力して下さい(コンソールにエクスプローラからフォルダをドラッグで入力出来ます）。  
+3.でコピーしたフォルダを入力して下さい。コンソールにエクスプローラからフォルダをドラッグで入力出来ます。（Windows7だとアドレスバー左端のアイコンをドラッグ）  
 	<img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/cmd_narou_init_2.png" width="600">
 	
 	下図のように表示されたら全てのインストール作業が完了です。  
