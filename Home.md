@@ -111,7 +111,7 @@ gem install narou
 	  gem install narou
 	  ```
 	
-	  と入力します。  
+	  と入力し、Enter キーを押します（以降も同じ）。  
 	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/cmd_gem_install.png" width="450">
 6. 小説を管理するために好きな場所にフォルダを作成し、そのフォルダを初期化します。
 	ここでは例えとして **C:\MyNovel** を管理用フォルダとして作成することで話を進めます。5.で立ち上げたコンソールで、
@@ -133,6 +133,12 @@ gem install narou
 	<img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/cmd_narou_init_3.png" width="600">
 
 これで **C:\MyNovel** フォルダの中でNarou.rbの各種コマンドが使用できるようになります。
+
+コマンドプロンプトを閉じたあと、再び narou コマンドを使う場合は、Win+R で cmd を入力し、コマンドプロンプトを開いたあと、`cd c:\MyNovel` と入力します。（フォルダの移動）  
+移動出来たら、各種 narou コマンドが使用出来ます。
+
+コマンドプロンプトのショートカットを作っておくと楽でしょう。（下図参考。クリックで拡大）  
+<a href="https://raw.github.com/wiki/whiteleaf7/narou/images/install/how_to_create_shortcut.png" target="_blank"><img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/how_to_create_shortcut.png" width="500"></a>
 
 <a name="attention"/>注意 - Attention
 -----------------------------------
