@@ -86,16 +86,18 @@ gem install narou
 
 1. Java8 をインストールします。
 	- [公式サイト](https://www.java.com/ja/download/manual.jsp) から使用しているOS用のファイルをダウンロードして、インストールします。
+	  ![java_download](https://raw.github.com/wiki/whiteleaf7/narou/images/install/java_download.png)
 2. Ruby をインストールします。
 	- [RubyInstaller](http://rubyinstaller.org/)からインストールするのが簡単です。（RubyInstaller以外は動作確認はしていません）
 	- Download → RubyInstallers の欄にある **Ruby 2.2.x** （x64がついてないほう）をダウンロードし、インストールします。
+	  ![java_download](https://raw.github.com/wiki/whiteleaf7/narou/images/install/ruby_installer_1.png)
 		- 途中で「Rubyの実行ファイルへ環境変数PATHを設定する」というチェックボックスが出てくるのでチェックして下さい。
 3. [AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html) をインストールします。
 	- **AozoraEpub3-1.1.0bXX** をダウンロード・解凍し、任意のフォルダにコピーします。
 	- インストールしたフォルダを覚えておきましょう。4.及び6.で必要になります。
 4. [kindlegen](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) をインストールします。
 	- *I agree to terms of use* にチェックを入れ、 **KindleGen v2.x for Windows (XP, Vista, 7)** をダウンロードし、解凍します。
-	- kindlegen.exe を **AozoraEpub3 をインストールしたフォルダにコピー** します。
+	- kindlegen.exe を3.でインストールした AozoraEpub3 のフォルダの中にコピーします。
 5. Narou.rb をインストールします。
 	- 下記の手順でコンソールから直接インストールをします。
 	- コンソールを立ち上げ（Winキーを押しながらRキーを押して「ファイル名を指定して実行」に cmd と入力すれば立ち上がります）、
