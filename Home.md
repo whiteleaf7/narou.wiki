@@ -85,7 +85,7 @@ gem install narou
 > * 4番のkindlegenのインストールはKindleを使わない方は必要ありません。
 
 1. Java8 をインストールします。
-	- **[公式サイト](https://www.java.com/ja/download/manual.jsp)** から使用しているOS用のファイルをダウンロードして、インストールします。  
+	- **[公式サイト](https://www.java.com/ja/download/manual.jsp)** からWindows用のファイルをダウンロードして、インストールします。  
 	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/java_download.png" width="500">
 2. Ruby をインストールします。
 	- **[RubyInstaller](http://rubyinstaller.org/)** からインストールするのが簡単です。（RubyInstaller以外は動作確認はしていません）  
