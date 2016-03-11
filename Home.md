@@ -85,27 +85,34 @@ gem install narou
 > * 4番のkindlegenのインストールはKindleを使わない方は必要ありません。
 
 1. Java8 をインストールします。
-	- [公式サイト](https://www.java.com/ja/download/manual.jsp) から使用しているOS用のファイルをダウンロードして、インストールします。
-	  ![java_download](https://raw.github.com/wiki/whiteleaf7/narou/images/install/java_download.png)
+	- **[公式サイト](https://www.java.com/ja/download/manual.jsp)** から使用しているOS用のファイルをダウンロードして、インストールします。  
+	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/java_download.png" width="500">
 2. Ruby をインストールします。
-	- [RubyInstaller](http://rubyinstaller.org/)からインストールするのが簡単です。（RubyInstaller以外は動作確認はしていません）
-	- Download → RubyInstallers の欄にある **Ruby 2.2.x** （x64がついてないほう）をダウンロードし、インストールします。
-	  ![java_download](https://raw.github.com/wiki/whiteleaf7/narou/images/install/ruby_installer_1.png)
-		- 途中で「Rubyの実行ファイルへ環境変数PATHを設定する」というチェックボックスが出てくるのでチェックして下さい。
-3. [AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html) をインストールします。
-	- **AozoraEpub3-1.1.0bXX** をダウンロード・解凍し、任意のフォルダにコピーします。
-	- インストールしたフォルダを覚えておきましょう。4.及び6.で必要になります。
-4. [kindlegen](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) をインストールします。
-	- *I agree to terms of use* にチェックを入れ、 **KindleGen v2.x for Windows (XP, Vista, 7)** をダウンロードし、解凍します。
-	- kindlegen.exe を3.でインストールした AozoraEpub3 のフォルダの中にコピーします。
+	- **[RubyInstaller](http://rubyinstaller.org/)** からインストールするのが簡単です。（RubyInstaller以外は動作確認はしていません）  
+	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/rubyinstaller_1.png" width="400">
+	- Download → RubyInstallers の欄にある **Ruby 2.2.x** （x64がついてないほう）をダウンロードし、インストールします。  
+	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/rubyinstaller_2.png" width="350">
+		- 途中で「Rubyの実行ファイルへ環境変数PATHを設定する」というチェックボックスが出てくるのでチェックして下さい。  
+		 <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/rubyinstaller_3.png" width="500">
+3. **[AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html)** をインストールします。
+	- **AozoraEpub3-1.1.0bXX** をダウンロード・解凍し、任意の場所にコピーします。  
+	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/aozoraepub3_1.png" width="350">
+	- コピーしたフォルダを開いておきましょう。4.及び6.で必要になります。  
+	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/aozoraepub3_2.png" width="500">
+4. **[kindlegen](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211)** をインストールします。
+	- *I agree to terms of use* にチェックを入れ、 **KindleGen v2.x for Windows (XP, Vista, 7)** をダウンロードし、解凍します。  
+	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/kindlegen_1.png" width="450">
+	- kindlegen.exe を3.でインストールした AozoraEpub3 のフォルダの中にコピーします。  
+	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/kindlegen_2.png" width="450">
 5. Narou.rb をインストールします。
-	- 下記の手順でコンソールから直接インストールをします。
+	- （注意：事前にダウンロードをするファイルはなく、下記の手順でコマンドから直接インストールします）
 	- コンソールを立ち上げ（Winキーを押しながらRキーを押して「ファイル名を指定して実行」に cmd と入力すれば立ち上がります）、
 	  ```
 	  gem install narou
 	  ```
 	
-	  と入力します。
+	  と入力します。  
+	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/cmd_gem_install.png" width="450">
 6. 小説を管理するために好きな場所にフォルダを作成し、そのフォルダを初期化します。
 	ここでは例えとして **C:\MyNovel** を管理用フォルダとして作成することで話を進めます。5.で立ち上げたコンソールで、
 	```plain
@@ -115,27 +122,15 @@ gem install narou
 	narou init
 	```
 	
-	と順番に入力します。`narou init`を入力したら、AozoraEpub3 のフォルダの入力を求められますので、
-2.でインストールしたフォルダを入力して下さい(コンソールにエクスプローラからフォルダをドラッグで入力出来ます）。
+	と順番に入力します。  
+	<img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/cmd_narou_init_1.png" width="350">
+
+	`narou init`を入力したら、AozoraEpub3 のフォルダの入力を求められるので、
+3.でコピーしたフォルダを入力して下さい(コンソールにエクスプローラからフォルダをドラッグで入力出来ます）。  
+	<img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/cmd_narou_init_2.png" width="600">
 	
-	以下に narou init からのコンソールの表示例を記述します。
-	```plain
-	c:\MyNovel>narou init
-	.narou/ を作成しました
-	小説データ/ を作成しました
-	------------------------------
-	AozoraEpub3の設定を行います
-		                          !!!WARNING!!!
-	AozoraEpub3の構成ファイルを書き換えます。narouコマンド用に別途新規インストールし
-	ておくことをオススメします
-	
-	AozoraEpub3のあるフォルダを入力して下さい
-	(未入力でスキップ):
-	>C:\Application\AozoraEpub3
-	
-	(次のファイルを書き換えました)
-	～～ 以下略 ～～
-	```
+	下図のように表示されたら全てのインストール作業が完了です。  
+	<img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/cmd_narou_init_3.png" width="600">
 
 これで **C:\MyNovel** フォルダの中でNarou.rbの各種コマンドが使用できるようになります。
 
