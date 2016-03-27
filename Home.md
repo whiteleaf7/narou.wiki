@@ -185,9 +185,11 @@ narou version
 
 <a name="support"/>サポート - Support
 -------------------------------------
-https://twitter.com/sasalove7 , http://whiteleaf.hatenablog.com/
+http://whiteleaf.hatenablog.com/
 
-上記のツイッター及びブログで今後要望等を取り扱いたいと思います。
+上記のブログのコメント欄、もしくは Github の Issue でバグ報告や要望を随時受け付けています。
+
+バグ報告される際は、バージョン等の報告を正確にお願いします。
 
 <a name="platform"/>動作環境 - Platform
 ---------------------------------------
