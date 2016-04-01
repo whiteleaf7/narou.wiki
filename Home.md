@@ -20,7 +20,7 @@ Narou.rb 説明書
 また、校正機能もありますので、小説としての一般的な整形ルールに矯正します。（例：感嘆符のあとにはスペースが必ずくる）
 
 対応小説サイト：
-+ 小説家になろう（小説を読もう！） http://syosetu.com/
++ 小説家になろう http://syosetu.com/
 + ノクターンノベルズ http://noc.syosetu.com/
 + ムーンライトノベルズ http://mnlt.syosetu.com/
 + ミッドナイトノベルズ http://mid.syosetu.com/
