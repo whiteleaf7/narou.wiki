@@ -25,7 +25,7 @@ Narou.rb 説明書
 + ムーンライトノベルズ http://mnlt.syosetu.com/
 + ハーメルン https://syosetu.org/
 + Arcadia http://www.mai-net.net/
-+ 暁 http://www.akatsuki-novels.com/　（※300話以上ある作品は未対応）
++ 暁 http://www.akatsuki-novels.com/ （※300話以上ある作品は未対応）
 + カクヨム https://kakuyomu.jp/
 
 コンソールで操作するアプリケーションですが、ブラウザを使って直感的に操作することができる WEB UI も搭載！（[デモページ](http://whiteleaf7.github.io/narou/demo/)）
