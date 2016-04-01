@@ -23,6 +23,7 @@ Narou.rb 説明書
 + 小説家になろう（小説を読もう） http://syosetu.com/
 + ノクターンノベルズ http://noc.syosetu.com/
 + ムーンライトノベルズ http://mnlt.syosetu.com/
++ ミッドナイトノベルズ http://mid.syosetu.com/
 + ハーメルン https://syosetu.org/
 + Arcadia http://www.mai-net.net/
 + 暁 http://www.akatsuki-novels.com/ （※300話以上ある作品は未対応）
