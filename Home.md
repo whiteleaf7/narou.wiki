@@ -147,7 +147,7 @@ gem install narou
 `narou init` をしたフォルダで、再度 `narou init` コマンドを実行し、AozoraEpub3 の設定を反映させて下さい。
 特に AozoraEpub3 をアップデートした時は、設定ファイル等が初期化されてしまいますので、Narou.rbの設定を反映させるためにもこの作業が必要です。
 
-**（narou init コマンドでデータが初期化されるということはありません）**
+**（narou init コマンドで小説データが削除されることはありません）**
 
 **Ruby本体をアップデートした時の注意**
 
@@ -175,7 +175,9 @@ Narou.rb 本体をアップデートするには、
 gem update narou
 ```
 
-とコンソールで実行して下さい。Narou.rb のバージョンは
+とコンソールで実行して下さい。もしくは、WEB UIの「Narou.rbについて」ダイアログからもアップデート出来ます。
+
+Narou.rb のバージョンは
 
 ```
 narou version
