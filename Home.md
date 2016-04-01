@@ -23,9 +23,10 @@ Narou.rb 説明書
 + 小説家になろう（小説を読もう） http://syosetu.com/
 + ノクターンノベルズ http://noc.syosetu.com/
 + ムーンライトノベルズ http://mnlt.syosetu.com/
-+ ハーメルン http://syosetu.org/
++ ハーメルン https://syosetu.org/
 + Arcadia http://www.mai-net.net/
-+ 暁 http://www.akatsuki-novels.com/
++ 暁 http://www.akatsuki-novels.com/　（※300話以上ある作品は未対応）
++ カクヨム https://kakuyomu.jp/
 
 コンソールで操作するアプリケーションですが、ブラウザを使って直感的に操作することができる WEB UI も搭載！（[デモページ](http://whiteleaf7.github.io/narou/demo/)）
 
