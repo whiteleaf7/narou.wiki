@@ -13,7 +13,7 @@ Narou.rb 説明書
 - [添付のDMincho.ttfについて](#about_dmincho_font)
 - [更新履歴](#changelog)
 
-<a name="summary"/>概要 - Summary
+<a name="summary"/>概要
 ---------------------------------
 このアプリは[小説家になろう](http://syosetu.com/)、[小説を読もう！](http://yomou.syosetu.com/)で公開されている小説の管理、及び電子書籍データへの
 変換を支援します。縦書き用に特化されており、横書き用に特化されたWEB小説を違和感なく縦書きで読むことが出来るようになります。
@@ -44,40 +44,30 @@ Narou.rb 説明書
 上で説明していない機能もまだあります。（更新された小説のどこが変更されたかを目視するdiffなど）
 
 
-<a name="screencapture"/>操作画面 - ScreenCapture
+<a name="screencapture"/>操作画面例
 -------------------------------------------
 ![WEB UI ScreenCapture](https://raw.github.com/wiki/whiteleaf7/narou/images/webui_cap.png)
 ![ScreenCapture](https://raw.github.com/wiki/whiteleaf7/narou/images/narou_cap.gif)
 
-<a name="author"/>作った人 - Author
+<a name="author"/>作った人
 ----------------------------------
 * whiteleaf
 * Blog: http://whiteleaf.hatenablog.com/
 * GitHub: https://github.com/whiteleaf7/narou
 
-<a name="require_tools"/>必須ツール - Require tools
+<a name="require_tools"/>必須ツール
 ---------------------------------------------------
 * Ruby 2.1.0以上(できるだけ最新版推奨）
-	* Windows: [RubyInstaller](http://rubyinstaller.org/) (32bit版推奨)
+	* Windows: [RubyInstaller](http://rubyinstaller.org/) (32bit版を入れて下さい)
 	* Mac: rbenvやrvmで最新を入れることを推奨
-	* Linux: ソースからビルドするなり
+	* Linux: 同上
 * [AozoraEpub3 1.1.0系(b41以上)](http://www18.atwiki.jp/hmdev/pages/21.html)
 * Java8以上（できるだけ最新を推奨）
 * [kindlegen 2.8以降](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) (Kindleを使うなら)
 
-<a name="how_to_install"/>インストール - How to install
+<a name="how_to_install"/>インストール
 -------------------------------------------------------
-### わかってる人向け：
-```
-gem install narou
-```
-でインストール出来ます。`narou` とタイプしてヘルプを参照して下さい。
 
-> Mac、Linuxでは `sudo gem install narou` としてインストールして下さい。rbenv等でインストールした場合は sudo は不要です。
-
-*****
-
-### 初心者向け：
 必須ツールのインストールを含めて説明します。すでに導入済みの場合は読み飛ばして下さい。
 
 ただし、AozoraEpub3 に関してだけは Narou.rb 用に別途新規インストールすることをオススメします。
@@ -142,7 +132,7 @@ gem install narou
 コマンドプロンプトのショートカットを作っておくと楽でしょう。（下図参考。クリックで拡大）  
 <a href="https://raw.github.com/wiki/whiteleaf7/narou/images/install/how_to_create_shortcut.png" target="_blank"><img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/how_to_create_shortcut.png" width="500"></a>
 
-<a name="attention"/>注意 - Attention
+<a name="attention"/>注意
 -----------------------------------
 **AozoraEpub3をアップデートした時の注意**
 
@@ -153,9 +143,9 @@ gem install narou
 
 **Ruby本体をアップデートした時の注意**
 
-Narou.rb は Ruby 本体の RubyGem というもので管理されています。Ruby 本体をアップデートした場合、RubyGem の状態もまっさらになりますので、 `gem install narou` を再度実行し新しく Narou.rb を入れなおして下さい。小説データは別のところで管理していますので、Ruby や Narou.rb のバージョンに関係なく扱うことが出来ます。
+Narou.rb は Ruby に標準添付されているの RubyGem というアプリケーション管理ツールでインストールされます。Ruby 本体をアップデートした場合、RubyGem の状態もまっさらになりますので、 `gem install narou` を再度実行し新しく Narou.rb を入れなおす必要があります。小説データ自体は独立したフォルダに保存されているので、Ruby や Narou.rb のバージョンに関係なく扱うことが出来ます。
 
-<a name="how_to_use"/>[[使い方]] - How to use
+<a name="how_to_use"/>[[使い方]]
 ---------------------------------------
 
 ### [[基本的な使い方]]
@@ -168,7 +158,7 @@ Narou.rb は Ruby 本体の RubyGem というもので管理されています�
 
 ### [[各コマンドUsage一覧]]
 
-<a name="how_to_update"/>アップデート - How to update
+<a name="how_to_update"/>アップデート
 -----------------------------------------------------
 
 Narou.rb 本体をアップデートするには、
@@ -187,30 +177,25 @@ narou version
 
 で表示出来ます。
 
-<a name="support"/>サポート - Support
+<a name="support"/>サポート
 -------------------------------------
 http://whiteleaf.hatenablog.com/
 
 上記のブログのコメント欄、もしくは Github の Issue でバグ報告や要望を随時受け付けています。
 
-バグ報告される際は、バージョン等の報告を正確にお願いします。
+バグ報告される際は、バージョンや再現方法の報告を正確にお願いします。
 
-<a name="platform"/>動作環境 - Platform
+趣味で作っているものなので、必ずしも対応するとは限らないことをご了承下さい。
+
+<a name="platform"/>動作環境
 ---------------------------------------
 
 ### OS別動作状況
 
-|OS名           |Rubyバージョン|動作|備考                                            |
-|---------------|--------------|:--:|------------------------------------------------|
-|Windows8.1       |Ruby 2.2.1    | ◎ |                                    |
-|Windows7       |Ruby 2.2.1    | ◎ |速いので推奨                                    |
-|Mac OS X       |Ruby 2.2.0    | ◎ |2.0に比べてかなり速いので入れられればオススメ    |
-|Linux          |Ruby 2.2.0    | ◎ |普段使ってないので確認はあまりしていません         |
-|Cygwin         |Ruby 2.2.0    | △ |？                      |
+Windows、MacOSX、Linux など、Ruby と Java が動けば基本的には動作すると思われます。<br>
+製作者は基本的に OSX を使用しているので、他の環境はほとんど確認していません。動かなかった時はご一報下さい。
 
-> ◎：動作確認済み、○：動くが一部怪しいところがあるかも、△：多分動くかも、×：動きません
-
-ここに載っているのは一部です。載っていなくても動く可能性はあります。
+FreeBSD などでも動くようですが、環境を用意することが困難なため、問題が起きた場合は独力で解決して下さい。修正のための Pull Request は歓迎します。
 
 ### 端末の自動認識での対応リスト
 
@@ -221,10 +206,12 @@ send コマンドの対応端末。<br />
 |--------------------|:------:|--------------------------------------------------------------|
 |Kindle Paperwhite   |   ◎   |表示の確認も動作確認も済  |
 |Kindle Voyage   |   ◎   |表示の確認も動作確認も済。この端末を元にチューニングしています|
-|Kindle Fire         |   ×   |MTP接続に対応していないため、動きません                                    |
-|Kobo シリーズ       |   ○   |情報を元に設定してありますが、動作未確認です。多分動きます    |
-|Sony Reader シリーズ|   ○   |情報を元に設定、動作未確認                                          |
-|他各種端末/アプリ   |   ？   |USBにつながるタイプならまだ望みはあります                     |
+|Kindle Oasis   |   ◎   |            |
+|Kindle Fire         |   ×   |MTP接続に対応していないため、動きません                                  |
+|Kobo シリーズ       |   ○   |情報を元に設定してありますが、問題はないようです    |
+|Sony Reader シリーズ|   ○   |情報を元に設定してありますが、問題はないようです                               |
+|他各種端末/アプリ   |   ？   |USBにつながるタイプなら対応は可能かもしれないので下記を参照                     |
+|メモリーカード    | 特殊 |設定ファイルを追加することでコピーが可能です   |
 
 Kindle 以外については端末を所有していないため動作未確認ですが、動いてるようです。
 Kindle 以外の環境の対応については、以下の情報があれば対応可能です。
@@ -235,10 +222,10 @@ Kindle 以外の環境の対応については、以下の情報があれば対�
 
 ### WEB UI の動作ブラウザ
 
-HTML5世代の、手に入る最も新しいバージョンを推奨します。特にIEに関しては9以下は動かない機能が多いかと思われます。
+HTML5世代の、手に入る最も新しいバージョンを推奨します。
 
 
-<a name="about_dmincho_font"/>添付のDMincho.ttfについて - About DMincho font
+<a name="about_dmincho_font"/>添付のDMincho.ttfについて
 ---------------------------------------------------------------------------
 WEB小説でよく見かける「あ゛」のような表現を、縦書きでも再現するための濁点つきフォントです。
 
@@ -252,7 +239,7 @@ WEB小説でよく見かける「あ゛」のような表現を、縦書きで�
 
 http://ux.getuploader.com/whiteleaf/download/23/ipam.rar
 
-<a name="changelog"/>更新履歴 - ChangeLog
+<a name="changelog"/>更新履歴
 -----------------------------------------
 
 [ChangeLog](https://github.com/whiteleaf7/narou/blob/master/ChangeLog.md) 参照
