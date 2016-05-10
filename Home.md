@@ -82,7 +82,7 @@ Narou.rb 説明書
 2. Ruby をインストールします。
 	- **[RubyInstaller](http://rubyinstaller.org/)** からインストールするのが簡単です。（RubyInstaller以外は動作確認はしていません）  
 	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/rubyinstaller_1.png" width="400">
-	- Download → RubyInstallers の欄にある **Ruby 2.2.x** （x64がついてないほう）をダウンロードし、インストールします。  
+	- Download → RubyInstallers の欄にある **Ruby 2.3.x** （x64がついてないほう）をダウンロードし、インストールします。  
 	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/rubyinstaller_2.png" width="350">
 		- 途中で「Rubyの実行ファイルへ環境変数PATHを設定する」というチェックボックスが出てくるのでチェックして下さい。  
 		 <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/rubyinstaller_3.png" width="500">
