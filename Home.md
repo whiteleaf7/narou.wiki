@@ -98,7 +98,7 @@ Narou.rb 説明書
 	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/kindlegen_2.png" width="450">
 5. Narou.rb をインストールします。
 	- （注意：事前にダウンロードをするファイルはなく、下記の手順でコマンドから直接インストールします）
-	- コンソールを立ち上げ（Winキーを押しながらRキーを押して「ファイル名を指定して実行」に cmd と入力すれば立ち上がります）、
+	- コマンドプロンプト（以下コンソール）を立ち上げ（「スタートメニュー → アクセサリ → コマンドプロンプト」で立ち上がります）、
 	  ```
 	  gem install narou
 	  ```
@@ -126,10 +126,10 @@ Narou.rb 説明書
 
 これで **C:\MyNovel** フォルダの中でNarou.rbの各種コマンドが使用できるようになります。
 
-コマンドプロンプトを閉じたあと、再び narou コマンドを使う場合は、Win+R で cmd を入力し、コマンドプロンプトを開いたあと、`cd c:\MyNovel` と入力します。（フォルダの移動）  
+コマンドプロンプトを閉じたあともう一度 narou コマンドを使う場合は、コマンドプロンプトを再度立ち上げ、`cd c:\MyNovel` と入力します。（フォルダの移動）  
 移動出来たら、各種 narou コマンドが使用出来ます。
 
-コマンドプロンプトのショートカットを作っておくと楽でしょう。（下図参考。クリックで拡大）  
+コマンドプロンプトを立ち上げるショートカットを作っておくと楽でしょう。（下図参考。クリックで拡大）  
 <a href="https://raw.github.com/wiki/whiteleaf7/narou/images/install/how_to_create_shortcut.png" target="_blank"><img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/how_to_create_shortcut.png" width="500"></a>
 
 <a name="attention"/>注意
