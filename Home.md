@@ -187,6 +187,10 @@ http://whiteleaf.hatenablog.com/
 
 趣味で作っているものなので、必ずしも対応するとは限らないことをご了承下さい。
 
+https://gitter.im/whiteleaf7/narou
+
+Gitter のチャットルームも用意しました。
+
 <a name="platform"/>動作環境
 ---------------------------------------
 
