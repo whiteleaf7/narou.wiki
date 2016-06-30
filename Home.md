@@ -10,6 +10,7 @@ Narou.rb 説明書
 - [アップデート](#how_to_update)
 - [サポート](#support)
 - [動作環境](#platform)
+- [開発の協力について](#development)
 - [添付のDMincho.ttfについて](#about_dmincho_font)
 - [更新履歴](#changelog)
 
@@ -227,6 +228,14 @@ Kindle 以外の環境の対応については、以下の情報があれば対�
 ### WEB UI の動作ブラウザ
 
 HTML5世代の、手に入る最も新しいバージョンを推奨します。
+
+
+<a name="development"/>開発の協力について
+--------------------------------------
+
+コードの提供は随時 GitHub の　Pull Request で受け付けています。
+
+バグ修正などでなく、新機能追加も歓迎です。（必ずマージするとは限りませんが）
 
 
 <a name="about_dmincho_font"/>添付のDMincho.ttfについて
