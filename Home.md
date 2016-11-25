@@ -106,6 +106,16 @@ Narou.rb 説明書
 	
 	  と入力し、Enter キーを押します（以降も同じ）。  
 	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/cmd_gem_install.png" width="450">
+
+	  もしエラーが出てインストールできなかった場合、
+	  ```
+	  gem install rubygems-update --source http://rubygems.org/
+	  update_rubygems
+	  gem install narou
+	  ```
+
+	  と入力するとうまくインストール出来るはずです。
+
 6. 小説を管理するために好きな場所にフォルダを作成し、そのフォルダを初期化します。
 	ここでは例えとして **C:\MyNovel** を管理用フォルダとして作成することで話を進めます。5.で立ち上げたコンソールで、
 	```plain
