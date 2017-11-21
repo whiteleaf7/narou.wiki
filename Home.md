@@ -190,7 +190,7 @@ narou version
 
 <a name="support"/>サポート
 -------------------------------------
-http://jbbs.shitaraba.net/computer/44668/
+http://jbbs.shitaraba.net/computer/44668/  
 上記掲示板もしくは Github Issue でバグ報告や要望を随時受け付けています。
 
 バグ報告される際は、バージョンや再現方法の報告を正確にお願いします。
