@@ -58,8 +58,8 @@ Narou.rb 説明書
 
 <a name="require_tools"/>必須ツール
 ---------------------------------------------------
-* Ruby 2.1.0以上(できるだけ最新版推奨）
-	* Windows: [RubyInstaller](http://rubyinstaller.org/) (32bit版を入れて下さい)
+* Ruby 2.5 以上(できるだけ最新版推奨）
+	* Windows: [RubyInstaller](http://rubyinstaller.org/)
 	* Mac: rbenvやrvmで最新を入れることを推奨
 	* Linux: 同上
 * [AozoraEpub3 1.1.0系(b41以上)](http://www18.atwiki.jp/hmdev/pages/21.html)
@@ -83,7 +83,7 @@ Narou.rb 説明書
 2. Ruby をインストールします。
 	- **[RubyInstaller](http://rubyinstaller.org/)** からインストールするのが簡単です。（RubyInstaller以外は動作確認はしていません）  
 	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/rubyinstaller_1.png" width="400">
-	- Download → RubyInstallers の欄にある **Ruby 2.3.x** （x64がついてないほう）をダウンロードし、インストールします。  （参考画像は古いので 2.2.2 ですが、新しいのがあればそちらをダウンロードしてください）
+	- Download → RubyInstallers の欄にある **Ruby+Devkit 2.5.?-? (x64)** をダウンロードし、インストールします。  （参考画像は撮影時のもので古いです）
 	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/rubyinstaller_2.png" width="350">
 		- 途中で「Rubyの実行ファイルへ環境変数PATHを設定する」というチェックボックスが出てくるのでチェックして下さい。  
 		 <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/rubyinstaller_3.png" width="500">
