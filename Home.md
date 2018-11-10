@@ -98,7 +98,7 @@ Narou.rb 説明書
 	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/kindlegen_2.png" width="450">
 5. Narou.rb をインストールします。
 	- （注意：事前にダウンロードをするファイルはなく、下記の手順でコマンドから直接インストールします）
-	- コマンドプロンプト（以下コンソール）を立ち上げ（Windowsキー+R を押して表示されるダイアログに cmd を入力で立ち上がります）、
+	- コマンドプロンプト（以下コンソール）を立ち上げ（Windowsキー+R を押して表示されるダイアログに `cmd` と入力すれば立ち上がります）、
 	  ```
 	  gem install narou
 	  ```
