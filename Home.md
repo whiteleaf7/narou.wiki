@@ -68,6 +68,7 @@
 * [AozoraEpub3 1.1.0系(b41以上)](http://www18.atwiki.jp/hmdev/pages/21.html)
 * Java8以上（できるだけ最新を推奨）
 * [kindlegen 2.8以降](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) (Kindleを使うなら)
+	* macOS Catalina 以降では64bit版しか動作しませんが、上記でダウンロードできる macOS 版は32bitなので使えません。[Kindle Previewer 3](https://kdp.amazon.co.jp/ja_JP/help/topic/G202131170) に入っている kindlegen が64bit版なので、それを取り出して使用してください
 
 <a name="how_to_install"/>インストール
 -------------------------------------------------------
