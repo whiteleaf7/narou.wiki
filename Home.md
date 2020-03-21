@@ -70,6 +70,8 @@
 * [kindlegen 2.8以降](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) (Kindleを使うなら)
 	* macOS Catalina 以降を使っている場合の注意：Catalina から64bit版アプリケーションしか動作しなくなりましたが、上記でダウンロードできる macOS 版は32bitなので使えません。[Kindle Previewer 3](https://kdp.amazon.co.jp/ja_JP/help/topic/G202131170) に入っている kindlegen が64bit版なので、それを取り出して使用してください
 
+おまけ：Dockerイメージを用意したので、分かる人はそっちのほうが簡単です。https://hub.docker.com/r/whiteleaf/narou
+
 <a name="how_to_install"/>インストール
 -------------------------------------------------------
 
