@@ -71,7 +71,8 @@
 	* macOS Catalina 以降を使っている場合の注意：Catalina から64bit版アプリケーションしか動作しなくなりましたが、上記でダウンロードできる macOS 版は32bitなので使えません。[Kindle Previewer 3](https://kdp.amazon.co.jp/ja_JP/help/topic/G202131170) に入っている kindlegen が64bit版なので、それを取り出して使用してください
 	* [注意] kindlegen の公式からの配布が終了してしまいました。当面の間、上記に書いてある様に Kindle Previwer の中から取り出せるので、それを使用してください。（Kindle Previwer で直接変換できる対応を今後導入予定）。Linux 版は存在しないため、どうしようもないです
 
-<s>おまけ：Dockerイメージを用意したので、分かる人はそっちのほうが簡単です。https://hub.docker.com/r/whiteleaf/narou</s>  
+<s>おまけ：Dockerイメージを用意したので、分かる人はそっちのほうが簡単です。  
+https://hub.docker.com/r/whiteleaf/narou</s>  
 Linux 版の kindlegen が手に入らなくあんってしまったため、動きません。
 
 <a name="how_to_install"/>インストール
