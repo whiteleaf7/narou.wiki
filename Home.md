@@ -62,15 +62,17 @@
 <a name="require_tools"/>必須ツール
 ---------------------------------------------------
 * Ruby 2.5 以上推奨 (2.7 は Narou.rb 3.5 から対応)
-	* Windows: [RubyInstaller](http://rubyinstaller.org/) からダウンロードしたものを強く推奨
+	* Windows: [RubyInstaller](http://rubyinstaller.org/) からダウンロードしたもののみ対応
 	* Mac: rbenvやrvmで最新を入れることを推奨
 	* Linux: 同上
-* [AozoraEpub3 1.1.0系(b41以上)](http://www18.atwiki.jp/hmdev/pages/21.html)
-* Java8以上（できるだけ最新を推奨）
-* [kindlegen 2.8以降](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211) (Kindleを使うなら)
+* [改造版AozoraEpub3](https://github.com/kyukyunyorituryo/AozoraEpub3)
+* Java8以上
+* kindlegen 2.8以降(Kindleを使うなら)
 	* macOS Catalina 以降を使っている場合の注意：Catalina から64bit版アプリケーションしか動作しなくなりましたが、上記でダウンロードできる macOS 版は32bitなので使えません。[Kindle Previewer 3](https://kdp.amazon.co.jp/ja_JP/help/topic/G202131170) に入っている kindlegen が64bit版なので、それを取り出して使用してください
+	* [注意] kindlegen の公式からの配布が終了してしまいました。当面の間、上記に書いてある様に Kindle Previwer の中から取り出せるので、それを使用してください。（Kindle Previwer で直接変換できる対応を今後導入予定）。Linux 版は存在しないため、どうしようもないです
 
-おまけ：Dockerイメージを用意したので、分かる人はそっちのほうが簡単です。https://hub.docker.com/r/whiteleaf/narou
+<s>おまけ：Dockerイメージを用意したので、分かる人はそっちのほうが簡単です。https://hub.docker.com/r/whiteleaf/narou</s>  
+Linux 版の kindlegen が手に入らなくあんってしまったため、動きません。
 
 <a name="how_to_install"/>インストール
 -------------------------------------------------------
@@ -92,12 +94,13 @@
 	- Download → RubyInstallers の欄にある **Ruby+Devkit 2.5.?-? (x64)** をダウンロードし、インストールします。 
 		- 途中で「Rubyの実行ファイルへ環境変数PATHを設定する」というチェックボックスが出てくるのでチェックして下さい。  
 		 <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/rubyinstaller_3.png" width="500">
-3. **[AozoraEpub3](http://www18.atwiki.jp/hmdev/pages/21.html)** をインストールします。
+3. **[AozoraEpub3](https://github.com/kyukyunyorituryo/AozoraEpub3)** をインストールします。
 	- **AozoraEpub3-1.1.0bXX** をダウンロード・解凍し、任意の場所にコピーします。  
 	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/aozoraepub3_1.png" width="350">
 	- コピーしたフォルダを開いておきましょう。4.及び6.で必要になります。  （WindowsにはZipファイルを直接開く機能がありますが、解凍をする必要があります）
 	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/aozoraepub3_2.png" width="500">
 4. **[kindlegen](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765211)** をインストールします。
+	- **[注意] kindlegen の配布が終了しているため、Kindle Previewer 3 の中身から取り出す必要があります。**
 	- *I agree to terms of use* にチェックを入れ、 **KindleGen v2.x for Windows (XP, Vista, 7)** をダウンロードし、解凍します。  
 	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/kindlegen_1.png" width="450">
 	- kindlegen.exe を3.でインストールした AozoraEpub3 のフォルダの中にコピーします。  
