@@ -65,7 +65,7 @@
 	* Windows: [RubyInstaller](http://rubyinstaller.org/) からダウンロードしたもののみ対応
 	* Mac: rbenvやrvmで最新を入れることを推奨
 	* Linux: 同上
-* [改造版AozoraEpub3](https://github.com/kyukyunyorituryo/AozoraEpub3)
+* [AozoraEpub3](https://w.atwiki.jp/hmdev/)
 * Java8以上
 * kindlegen 2.8以降(Kindleを使うなら)
 	* macOS Catalina 以降を使っている場合の注意：Catalina から64bit版アプリケーションしか動作しなくなりましたが、上記でダウンロードできる macOS 版は32bitなので使えません。[Kindle Previewer 3](https://kdp.amazon.co.jp/ja_JP/help/topic/G202131170) に入っている kindlegen が64bit版なので、それを取り出して使用してください
@@ -95,7 +95,7 @@ Linux 版の kindlegen が手に入らなくなってしまったため、動き
 	- Download → RubyInstallers の欄にある **Ruby+Devkit 2.5.?-? (x64)** をダウンロードし、インストールします。 
 		- 途中で「Rubyの実行ファイルへ環境変数PATHを設定する」というチェックボックスが出てくるのでチェックして下さい。  
 		 <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/rubyinstaller_3.png" width="500">
-3. **[AozoraEpub3](https://github.com/kyukyunyorituryo/AozoraEpub3)** をインストールします。
+3. **[AozoraEpub3](https://w.atwiki.jp/hmdev/)** をインストールします。
 	- **AozoraEpub3-1.1.0bXX** をダウンロード・解凍し、任意の場所にコピーします。  
 	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/aozoraepub3_1.png" width="350">
 	- コピーしたフォルダを開いておきましょう。4.及び6.で必要になります。  （WindowsにはZipファイルを直接開く機能がありますが、解凍をする必要があります）
