@@ -73,7 +73,7 @@
 
 <s>おまけ：Dockerイメージを用意したので、分かる人はそっちのほうが簡単です。  
 https://hub.docker.com/r/whiteleaf/narou</s>  
-Linux 版の kindlegen が手に入らなくあんってしまったため、動きません。
+Linux 版の kindlegen が手に入らなくなってしまったため、動きません。
 
 <a name="how_to_install"/>インストール
 -------------------------------------------------------
