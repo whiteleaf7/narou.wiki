@@ -61,7 +61,7 @@
 
 <a name="require_tools"/>必須ツール
 ---------------------------------------------------
-* Ruby 2.5 以上推奨 (2.7 は Narou.rb 3.5 から対応)
+* Ruby 2.5 以上推奨 (3.0 は Narou.rb 3.6 から対応)
 	* Windows: [RubyInstaller](http://rubyinstaller.org/) からダウンロードしたもののみ対応
 	* Mac: rbenvやrvmで最新を入れることを推奨
 	* Linux: 同上
