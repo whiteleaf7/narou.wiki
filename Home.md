@@ -92,7 +92,7 @@ Linux 版の kindlegen が手に入らなくなってしまったため、動き
 2. Ruby をインストールします。
 	- **[RubyInstaller](http://rubyinstaller.org/)** からインストールするのが簡単です。（RubyInstaller以外は動作確認はしていません）  
 	  <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/rubyinstaller_1.png" width="400">
-	- Download → RubyInstallers の欄にある **Ruby+Devkit 2.5.?-? (x64)** をダウンロードし、インストールします。 
+	- Download → RubyInstallers の欄にある **Ruby+Devkit 3.X.X-X (x64)** をダウンロードし、インストールします。 
 		- 途中で「Rubyの実行ファイルへ環境変数PATHを設定する」というチェックボックスが出てくるのでチェックして下さい。  
 		 <img src="https://raw.github.com/wiki/whiteleaf7/narou/images/install/rubyinstaller_3.png" width="500">
 3. **[AozoraEpub3](https://w.atwiki.jp/hmdev/)** をインストールします。
